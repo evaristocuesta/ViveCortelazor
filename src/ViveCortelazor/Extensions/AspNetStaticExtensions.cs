@@ -109,20 +109,25 @@ public static class AspNetStaticExtensions
     {
         public static ResourceInfoBase CreateResource(string path)
         {
-            if (path.EndsWith(".css"))
+            switch (Path.GetExtension(path).ToLowerInvariant())
             {
-                return new CssResource(path);
+                case ".css":
+                    return new CssResource(path);
+                case ".js":
+                    return new JsResource(path);
+                case ".svg":
+                case ".jpg":
+                case ".jpeg":
+                case ".png":
+                case ".webp":
+                case ".gif":
+                case ".ico":
+                case ".woff":
+                case ".woff2":
+                    return new BinResource(path);
+                default:
+                    return new PageResource(path) { OptimizationType = OptimizationType.None };
             }
-            if (path.EndsWith(".js"))
-            {
-                return new JsResource(path);
-            }
-            if (path.EndsWith(".svg") || path.EndsWith(".jpg") || path.EndsWith(".png"))
-            {
-                return new BinResource(path);
-            }
-
-            return new PageResource(path) { OptimizationType = OptimizationType.None };
         }
     }
 }
