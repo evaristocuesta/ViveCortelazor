@@ -58,6 +58,39 @@ public class ViveCortelazorTests : PageTest
     }
 
     [Test]
+    public async Task RootPageHasCanonicalForBots()
+    {
+        var context = await Browser.NewContextAsync(new()
+        {
+            BaseURL = _baseUrl,
+            ExtraHTTPHeaders = new Dictionary<string, string>
+            {
+                ["User-Agent"] = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+            }
+        });
+        var page = await context.NewPageAsync();
+
+        await page.GotoAsync("");
+
+        string baseUrl = _baseUrl.TrimEnd('/');
+        Assert.That(
+            await page.GetAttributeAsync("link[rel='canonical']", "href"),
+            Is.EqualTo($"{baseUrl}/"));
+        Assert.That(
+            await page.GetAttributeAsync("link[rel='alternate'][hreflang='es']", "href"),
+            Is.EqualTo($"{baseUrl}/es"));
+        Assert.That(
+            await page.GetAttributeAsync("link[rel='alternate'][hreflang='en']", "href"),
+            Is.EqualTo($"{baseUrl}/en"));
+        Assert.That(
+            await page.GetAttributeAsync("link[rel='alternate'][hreflang='x-default']", "href"),
+            Is.EqualTo($"{baseUrl}/"));
+
+        await context.CloseAsync();
+        await context.DisposeAsync();
+    }
+
+    [Test]
     [TestCase("page-no-exists")]
     public async Task NotFoundPageIsNoIndex(string url)
     {
