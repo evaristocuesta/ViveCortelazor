@@ -1,0 +1,219 @@
+@using System.Globalization
+@using System.Text.Encodings.Web
+@using System.Text.Json
+@using System.Text.Unicode
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Microsoft.Extensions.Options
+@using ViveCortelazor.Extensions
+@using ViveCortelazor.Options
+
+@inject IOptions<WebSettings> WebSettings
+
+@functions {
+    private string? GetViewDataString(string key)
+    {
+        string? value = ViewData[key] switch
+        {
+            null => null,
+            string text => text,
+            LocalizedHtmlString localized => localized.Value,
+            var other => other.ToString()
+        };
+
+        return string.IsNullOrWhiteSpace(value) ? null : value;
+    }
+
+    private static Dictionary<string, object> BuildListItem(int position, string name, string url)
+    {
+        return new Dictionary<string, object>
+        {
+            ["@type"] = "ListItem",
+            ["position"] = position,
+            ["name"] = name,
+            ["item"] = url
+        };
+    }
+}
+
+@{
+    string? structuredDataJson = null;
+
+    var routeData = ViewContext.RouteData;
+    string controller = routeData.Values["Controller"]?.ToString() ?? string.Empty;
+    string action = routeData.Values["Action"]?.ToString() ?? string.Empty;
+    bool isErrorPage = "Error".Equals(action);
+    string? robots = GetViewDataString("Robots");
+    bool isNoIndex = isErrorPage
+        || (robots is not null && robots.Contains("noindex", StringComparison.OrdinalIgnoreCase));
+
+    if (!isNoIndex)
+    {
+        string lang = ViewContext.GetLang();
+        bool isEnglish = "en".Equals(lang, StringComparison.OrdinalIgnoreCase);
+        string host = WebSettings.Value.Host.TrimEnd('/');
+        string currentCanonical = Url.Canonical(host, routeData, CultureInfo.CurrentCulture.Name);
+        string? title = GetViewDataString("StructuredDataTitle") ?? GetViewDataString("Title");
+        string? description = GetViewDataString("Description");
+        string? image = GetViewDataString("Image");
+        string imageUrl = image is null
+            ? string.Empty
+            : image.StartsWith("http", StringComparison.OrdinalIgnoreCase)
+                ? image
+                : $"{host}{image}";
+        DateOnly? publishedDate = ViewData["PublishedDate"] is DateOnly date ? date : null;
+        string? publishedTime = publishedDate?
+            .ToDateTime(TimeOnly.MinValue, DateTimeKind.Utc)
+            .ToString("yyyy-MM-ddTHH:mm:ssZ");
+
+        bool isHome = "Home".Equals(controller) && ("Home".Equals(action) || "Index".Equals(action));
+        bool isBlogPost = "Post".Equals(action);
+        bool isContentPage = "Page".Equals(action);
+        bool isAccommodation = "Accommodation".Equals(controller) && "Index".Equals(action);
+
+        var graph = new List<Dictionary<string, object>>
+        {
+            new()
+            {
+                ["@type"] = "WebSite",
+                ["@id"] = $"{host}/#website",
+                ["name"] = "Vive Cortelazor",
+                ["alternateName"] = "Vive Cortelazor - Sierra de Aracena",
+                ["url"] = $"{host}/",
+                ["inLanguage"] = new[] { "es", "en" }
+            }
+        };
+
+        if (isHome)
+        {
+            var destination = new Dictionary<string, object>
+            {
+                ["@type"] = "TouristDestination",
+                ["@id"] = $"{host}/#destination",
+                ["name"] = "Cortelazor la Real",
+                ["url"] = currentCanonical,
+                ["containedInPlace"] = new Dictionary<string, object>
+                {
+                    ["@type"] = "Place",
+                    ["name"] = "Sierra de Aracena"
+                },
+                ["address"] = new Dictionary<string, object>
+                {
+                    ["@type"] = "PostalAddress",
+                    ["addressLocality"] = "Cortelazor la Real",
+                    ["addressRegion"] = "Huelva",
+                    ["addressCountry"] = "ES"
+                }
+            };
+
+            if (description is not null)
+            {
+                destination["description"] = description;
+            }
+
+            if (imageUrl.Length > 0)
+            {
+                destination["image"] = imageUrl;
+            }
+
+            graph.Add(destination);
+        }
+
+        if (isBlogPost)
+        {
+            var article = new Dictionary<string, object>
+            {
+                ["@type"] = "BlogPosting",
+                ["@id"] = $"{currentCanonical}#article",
+                ["mainEntityOfPage"] = new Dictionary<string, object>
+                {
+                    ["@type"] = "WebPage",
+                    ["@id"] = currentCanonical
+                },
+                ["url"] = currentCanonical,
+                ["inLanguage"] = lang,
+                ["author"] = new Dictionary<string, object>
+                {
+                    ["@type"] = "Person",
+                    ["name"] = "Evaristo Cuesta",
+                    ["url"] = "https://www.evaristocuesta.com"
+                },
+                ["publisher"] = new Dictionary<string, object>
+                {
+                    ["@type"] = "Organization",
+                    ["name"] = "Vive Cortelazor",
+                    ["logo"] = new Dictionary<string, object>
+                    {
+                        ["@type"] = "ImageObject",
+                        ["url"] = $"{host}/images/fox.svg"
+                    }
+                },
+                ["isPartOf"] = new Dictionary<string, object>
+                {
+                    ["@id"] = $"{host}/#website"
+                }
+            };
+
+            if (title is not null)
+            {
+                article["headline"] = title;
+            }
+
+            if (description is not null)
+            {
+                article["description"] = description;
+            }
+
+            if (imageUrl.Length > 0)
+            {
+                article["image"] = new[] { imageUrl };
+            }
+
+            if (publishedTime is not null)
+            {
+                article["datePublished"] = publishedTime;
+                article["dateModified"] = publishedTime;
+            }
+
+            graph.Add(article);
+        }
+
+        if (isBlogPost || isContentPage || isAccommodation)
+        {
+            var items = new List<Dictionary<string, object>>
+            {
+                BuildListItem(1, isEnglish ? "Home" : "Inicio", $"{host}/{lang}")
+            };
+
+            if (isBlogPost)
+            {
+                items.Add(BuildListItem(2, "Blog", $"{host}/{lang}/blog"));
+            }
+
+            if (title is not null)
+            {
+                items.Add(BuildListItem(items.Count + 1, title, currentCanonical));
+            }
+
+            graph.Add(new Dictionary<string, object>
+            {
+                ["@type"] = "BreadcrumbList",
+                ["@id"] = $"{currentCanonical}#breadcrumb",
+                ["itemListElement"] = items
+            });
+        }
+
+        structuredDataJson = JsonSerializer.Serialize(new Dictionary<string, object>
+        {
+            ["@context"] = "https://schema.org",
+            ["@graph"] = graph
+        }, new JsonSerializerOptions
+        {
+            Encoder = JavaScriptEncoder.Create(UnicodeRanges.All)
+        });
+    }
+}
+
+@if (structuredDataJson is not null)
+{
+    <script type="application/ld+json">@Html.Raw(structuredDataJson)</script>
+}

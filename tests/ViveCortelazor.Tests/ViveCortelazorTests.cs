@@ -1,4 +1,6 @@
-﻿using ViveCortelazor.Tests.TestCases;
+﻿using System.Text.Json;
+using ViveCortelazor.Services;
+using ViveCortelazor.Tests.TestCases;
 
 namespace ViveCortelazor.Tests;
 
@@ -66,6 +68,9 @@ public class ViveCortelazorTests : PageTest
 
         var canonicalCount = await Page.Locator("link[rel='canonical']").CountAsync();
         Assert.That(canonicalCount, Is.Zero, $"Canonical link should not be rendered for {url}");
+
+        var structuredDataCount = await Page.Locator("script[type='application/ld+json']").CountAsync();
+        Assert.That(structuredDataCount, Is.Zero, $"JSON-LD should not be rendered for {url}");
     }
 
     [Test]
@@ -79,6 +84,80 @@ public class ViveCortelazorTests : PageTest
 
         var robots = await Page.GetAttributeAsync("meta[name='robots']", "content");
         Assert.That(robots, Is.EqualTo("noindex,follow"), $"Robots meta mismatch for {url}");
+    }
+
+    [Test]
+    [TestCase("")]
+    [TestCase("es")]
+    [TestCase("en")]
+    public async Task HomeHasStructuredData(string url)
+    {
+        await Page.GotoAsync(url);
+        using var document = await GetStructuredDataAsync();
+        string baseUrl = _baseUrl.TrimEnd('/');
+
+        var website = GetStructuredDataNode(document, "WebSite");
+        Assert.That(website.GetProperty("name").GetString(), Is.EqualTo("Vive Cortelazor"));
+        Assert.That(website.GetProperty("url").GetString(), Is.EqualTo($"{baseUrl}/"));
+
+        var destination = GetStructuredDataNode(document, "TouristDestination");
+        Assert.That(destination.GetProperty("name").GetString(), Is.EqualTo("Cortelazor la Real"));
+        Assert.That(
+            destination.GetProperty("address").GetProperty("addressLocality").GetString(),
+            Is.EqualTo("Cortelazor la Real"));
+    }
+
+    [Test]
+    [TestCase("es/historia", "es", "Inicio", "Historia")]
+    [TestCase("en/history", "en", "Home", "History")]
+    public async Task ContentPageHasBreadcrumbStructuredData(
+        string url,
+        string lang,
+        string expectedHomeName,
+        string expectedPageName)
+    {
+        await Page.GotoAsync(url);
+        using var document = await GetStructuredDataAsync();
+        string baseUrl = _baseUrl.TrimEnd('/');
+
+        var breadcrumb = GetStructuredDataNode(document, "BreadcrumbList");
+        var items = breadcrumb.GetProperty("itemListElement").EnumerateArray().ToList();
+
+        Assert.That(items, Has.Count.EqualTo(2));
+        Assert.That(items[0].GetProperty("name").GetString(), Is.EqualTo(expectedHomeName));
+        Assert.That(items[0].GetProperty("item").GetString(), Is.EqualTo($"{baseUrl}/{lang}"));
+        Assert.That(items[1].GetProperty("name").GetString(), Is.EqualTo(expectedPageName));
+        Assert.That(items[1].GetProperty("item").GetString(), Is.EqualTo($"{baseUrl}/{url}"));
+    }
+
+    [Test]
+    [TestCase("es")]
+    [TestCase("en")]
+    public async Task BlogPostHasArticleStructuredData(string lang)
+    {
+        var post = new ContentService().GetContentList("Content/Blog", lang, 1).Single();
+        await Page.GotoAsync($"{lang}/blog/{post.Slug}");
+        using var document = await GetStructuredDataAsync();
+        string baseUrl = _baseUrl.TrimEnd('/');
+
+        var article = GetStructuredDataNode(document, "BlogPosting");
+        Assert.That(article.GetProperty("headline").GetString(), Is.EqualTo(post.Title));
+        Assert.That(article.GetProperty("description").GetString(), Is.EqualTo(post.Description));
+        Assert.That(
+            article.GetProperty("datePublished").GetString(),
+            Does.StartWith(post.Date.ToString("yyyy-MM-dd")));
+        Assert.That(
+            article.GetProperty("image").EnumerateArray().Single().GetString(),
+            Is.EqualTo($"{baseUrl}{post.Image}"));
+
+        var breadcrumb = GetStructuredDataNode(document, "BreadcrumbList");
+        var items = breadcrumb.GetProperty("itemListElement").EnumerateArray().ToList();
+
+        Assert.That(items, Has.Count.EqualTo(3));
+        Assert.That(items[1].GetProperty("name").GetString(), Is.EqualTo("Blog"));
+        Assert.That(items[1].GetProperty("item").GetString(), Is.EqualTo($"{baseUrl}/{lang}/blog"));
+        Assert.That(items[2].GetProperty("name").GetString(), Is.EqualTo(post.Title));
+        Assert.That(items[2].GetProperty("item").GetString(), Is.EqualTo($"{baseUrl}/{lang}/blog/{post.Slug}"));
     }
 
     [TestCase("", "en", "lang-en")]
@@ -354,6 +433,32 @@ public class ViveCortelazorTests : PageTest
                         $"{fileUrl} is broken (Status code: {response.StatusCode}).");
             }
         }
+    }
+
+    private async Task<JsonDocument> GetStructuredDataAsync()
+    {
+        var structuredData = Page.Locator("script[type='application/ld+json']");
+        Assert.That(await structuredData.CountAsync(), Is.EqualTo(1), "Expected one JSON-LD script block");
+
+        string? json = await structuredData.TextContentAsync();
+        Assert.That(json, Is.Not.Null.And.Not.Empty, "JSON-LD script block should not be empty");
+
+        var document = JsonDocument.Parse(json!);
+        Assert.That(
+            document.RootElement.GetProperty("@context").GetString(),
+            Is.EqualTo("https://schema.org"));
+
+        return document;
+    }
+
+    private static JsonElement GetStructuredDataNode(JsonDocument document, string type)
+    {
+        var nodes = document.RootElement.GetProperty("@graph").EnumerateArray()
+            .Where(node => node.TryGetProperty("@type", out var nodeType) && nodeType.GetString() == type)
+            .ToList();
+
+        Assert.That(nodes, Has.Count.EqualTo(1), $"Expected one {type} JSON-LD node");
+        return nodes[0];
     }
 
     public override BrowserNewContextOptions ContextOptions()
