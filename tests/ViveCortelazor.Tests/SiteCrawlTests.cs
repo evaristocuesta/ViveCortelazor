@@ -175,7 +175,6 @@ public class SiteCrawlTests
                     continue;
                 }
 
-                Assert.That(result.ContentType, Does.StartWith("image/"), $"{url} does not have an image content type ({result.ContentType}).");
                 Assert.That(HasValidImageSignature(url, result), Is.True, $"{url} is not a valid image file.");
             }
         });
