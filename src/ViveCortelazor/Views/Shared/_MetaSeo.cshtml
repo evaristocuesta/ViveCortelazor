@@ -1,49 +1,160 @@
 ﻿@using System.Globalization
+@using Microsoft.AspNetCore.Mvc.Localization
 @using Microsoft.Extensions.Options
 @using ViveCortelazor.Extensions
 @using ViveCortelazor.Options
 
 @inject IOptions<WebSettings> WebSettings
 
-@{
-    bool chooseLanguage = "Home".Equals(ViewContext.RouteData.Values["Action"]);
-    string currentCanonical = Url.Canonical(WebSettings.Value.Host, ViewContext.RouteData, @CultureInfo.CurrentCulture.Name);
-    string esCanonical = chooseLanguage ? $"{WebSettings.Value.Host}/es" : Url.Canonical(WebSettings.Value.Host, ViewContext.RouteData, "es");
-    string enCanonical = chooseLanguage ? $"{WebSettings.Value.Host}/en" : Url.Canonical(WebSettings.Value.Host, ViewContext.RouteData, "en");
-    string imagePath = $"{WebSettings.Value.Host}{ViewData["Image"]}";
+@functions {
+    private string? GetViewDataString(string key)
+    {
+        string? value = ViewData[key] switch
+        {
+            null => null,
+            string text => text,
+            LocalizedHtmlString localized => localized.Value,
+            var other => other.ToString()
+        };
+
+        return string.IsNullOrWhiteSpace(value) ? null : value;
+    }
 }
 
-<title>@ViewData["Title"]</title>
-<meta name="description" content="@ViewData["Description"]" />
-<meta name="keywords" content="@ViewData["Keywords"]" />
-<meta name="image" content="@imagePath" />
+@{
+    string? title = GetViewDataString("Title");
+    string? description = GetViewDataString("Description");
+    string? keywords = GetViewDataString("Keywords");
+    string? robots = GetViewDataString("Robots");
+    string? image = GetViewDataString("Image");
+    string? imageWidth = GetViewDataString("ImageWidth");
+    string? imageHeight = GetViewDataString("ImageHeight");
+
+    var routeData = ViewContext.RouteData;
+    string? action = routeData.Values["Action"]?.ToString();
+    bool chooseLanguage = "Home".Equals(action);
+    bool isErrorPage = "Error".Equals(action);
+
+    string host = WebSettings.Value.Host.TrimEnd('/');
+    string currentCanonical = isErrorPage
+        ? string.Empty
+        : Url.Canonical(host, routeData, CultureInfo.CurrentCulture.Name);
+    string esCanonical = chooseLanguage ? $"{host}/es" : Url.Canonical(host, routeData, "es");
+    string enCanonical = chooseLanguage ? $"{host}/en" : Url.Canonical(host, routeData, "en");
+    string xDefaultCanonical = chooseLanguage ? $"{host}/" : esCanonical;
+
+    string imageUrl = image is null
+        ? string.Empty
+        : image.StartsWith("http", StringComparison.OrdinalIgnoreCase)
+            ? image
+            : $"{host}{image}";
+    string twitterCard = imageUrl.Length > 0 ? "summary_large_image" : "summary";
+
+    string ogType = GetViewDataString("OgType") ?? "website";
+    DateOnly? publishedDate = ViewData["PublishedDate"] is DateOnly date ? date : null;
+    string? publishedTime = publishedDate?.ToDateTime(TimeOnly.MinValue, DateTimeKind.Utc).ToString("yyyy-MM-ddTHH:mm:ssZ");
+
+    string currentLocale = "en".Equals(CultureInfo.CurrentCulture.Name, StringComparison.OrdinalIgnoreCase)
+        ? "en_US"
+        : "es_ES";
+    string alternateLocale = currentLocale == "en_US" ? "es_ES" : "en_US";
+}
+
+@if (title is not null)
+{
+    <title>@title</title>
+}
+@if (description is not null)
+{
+    <meta name="description" content="@description" />
+}
+@if (keywords is not null)
+{
+    <meta name="keywords" content="@keywords" />
+}
+@if (imageUrl.Length > 0)
+{
+    <meta name="image" content="@imageUrl" />
+}
 <meta name="author" content="Evaristo Cuesta" />
 <!-- Google - Search Engine Tags-->
-<meta itemprop="name" content="@ViewData["Title"]" />
-<meta itemprop="description" content="@ViewData["Description"]" />
-<meta itemprop="image" content="@imagePath" />
+@if (title is not null)
+{
+    <meta itemprop="name" content="@title" />
+}
+@if (description is not null)
+{
+    <meta itemprop="description" content="@description" />
+}
+@if (imageUrl.Length > 0)
+{
+    <meta itemprop="image" content="@imageUrl" />
+}
 <!-- Twitter Meta Tags-->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="@ViewData["Title"]" />
-<meta name="twitter:description" content="@ViewData["Description"]" />
-<meta name="twitter:image" content="@imagePath" />
+<meta name="twitter:card" content="@twitterCard" />
+@if (title is not null)
+{
+    <meta name="twitter:title" content="@title" />
+}
+@if (description is not null)
+{
+    <meta name="twitter:description" content="@description" />
+}
+@if (imageUrl.Length > 0)
+{
+    <meta name="twitter:image" content="@imageUrl" />
+}
 <!-- Facebook Meta Tags-->
-<meta property="og:url" content="@currentCanonical" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="@ViewData["Title"]" />
+@if (!string.IsNullOrEmpty(currentCanonical))
+{
+    <meta property="og:url" content="@currentCanonical" />
+}
+<meta property="og:type" content="@ogType" />
+<meta property="og:locale" content="@currentLocale" />
+<meta property="og:locale:alternate" content="@alternateLocale" />
+@if (title is not null)
+{
+    <meta property="og:title" content="@title" />
+}
 <meta property="og:site_name" content="Vive Cortelazor - Sierra de Aracena" />
-<meta property="og:description" content="@ViewData["Description"]" />
-<meta property="og:image" content="@imagePath" />
-<meta property="og:image:secure_url" content="@imagePath" />
-<meta property="og:image:alt" content="@ViewData["Description"]" />
-<meta property="og:image:height" content="@ViewData["ImageHeight"]" />
-<meta property="og:image:width" content="@ViewData["ImageWidth"]" />
+@if (description is not null)
+{
+    <meta property="og:description" content="@description" />
+}
+@if (imageUrl.Length > 0)
+{
+    <meta property="og:image" content="@imageUrl" />
+    <meta property="og:image:secure_url" content="@imageUrl" />
+    if (description is not null || title is not null)
+    {
+        <meta property="og:image:alt" content="@(description ?? title)" />
+    }
+    if (imageHeight is not null)
+    {
+        <meta property="og:image:height" content="@imageHeight" />
+    }
+    if (imageWidth is not null)
+    {
+        <meta property="og:image:width" content="@imageWidth" />
+    }
+}
+@if (publishedTime is not null)
+{
+    <meta property="article:published_time" content="@publishedTime" />
+}
 <!-- Robots-->
-<meta name="robots" content="@ViewData["Robots"]">
+@if (robots is not null)
+{
+    <meta name="robots" content="@robots">
+}
 <!-- Icon-->
 <link rel="icon" type="image/svg+xml" href="~/images/fox.svg">
-<!-- Canonical-->
-<link rel="canonical" href="@currentCanonical" />
-<!-- Languages-->
-<link rel="alternate" hreflang="es" href="@esCanonical" />
-<link rel="alternate" hreflang="en" href="@enCanonical" />
+@if (!string.IsNullOrEmpty(currentCanonical))
+{
+    <!-- Canonical-->
+    <link rel="canonical" href="@currentCanonical" />
+    <!-- Languages-->
+    <link rel="alternate" hreflang="es" href="@esCanonical" />
+    <link rel="alternate" hreflang="en" href="@enCanonical" />
+    <link rel="alternate" hreflang="x-default" href="@xDefaultCanonical" />
+}

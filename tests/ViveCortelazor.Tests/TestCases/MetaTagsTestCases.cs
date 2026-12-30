@@ -18,12 +18,24 @@ public class MetaTagsTestCases : IEnumerable
     public IEnumerator GetEnumerator()
     {
         yield return new TestCaseData(
+            "",
+            $"{_baseUrl}/",
+            new Dictionary<string, string>
+            {
+                { "es", $"{_baseUrl}/es" },
+                { "en", $"{_baseUrl}/en" },
+                { "x-default", $"{_baseUrl}/" }
+            }
+        );
+
+        yield return new TestCaseData(
             "es",
             $"{_baseUrl}/es",
             new Dictionary<string, string>
             {
                 { "es", $"{_baseUrl}/es" },
-                { "en", $"{_baseUrl}/en" }
+                { "en", $"{_baseUrl}/en" },
+                { "x-default", $"{_baseUrl}/es" }
             }
         );
 
@@ -33,7 +45,8 @@ public class MetaTagsTestCases : IEnumerable
             new Dictionary<string, string>
             {
                 { "es", $"{_baseUrl}/es" },
-                { "en", $"{_baseUrl}/en" }
+                { "en", $"{_baseUrl}/en" },
+                { "x-default", $"{_baseUrl}/es" }
             }
         );
 
@@ -43,7 +56,8 @@ public class MetaTagsTestCases : IEnumerable
             new Dictionary<string, string>
             {
                 { "es", $"{_baseUrl}/es/privacidad" },
-                { "en", $"{_baseUrl}/en/privacy" }
+                { "en", $"{_baseUrl}/en/privacy" },
+                { "x-default", $"{_baseUrl}/es/privacidad" }
             }
         );
 
@@ -53,7 +67,8 @@ public class MetaTagsTestCases : IEnumerable
             new Dictionary<string, string>
             {
                 { "es", $"{_baseUrl}/es/privacidad" },
-                { "en", $"{_baseUrl}/en/privacy" }
+                { "en", $"{_baseUrl}/en/privacy" },
+                { "x-default", $"{_baseUrl}/es/privacidad" }
             }
         );
 
@@ -63,7 +78,8 @@ public class MetaTagsTestCases : IEnumerable
             new Dictionary<string, string>
             {
                 { "es", $"{_baseUrl}/es/cookies" },
-                { "en", $"{_baseUrl}/en/cookies" }
+                { "en", $"{_baseUrl}/en/cookies" },
+                { "x-default", $"{_baseUrl}/es/cookies" }
             }
         );
 
@@ -73,7 +89,8 @@ public class MetaTagsTestCases : IEnumerable
             new Dictionary<string, string>
             {
                 { "es", $"{_baseUrl}/es/cookies" },
-                { "en", $"{_baseUrl}/en/cookies" }
+                { "en", $"{_baseUrl}/en/cookies" },
+                { "x-default", $"{_baseUrl}/es/cookies" }
             }
         );
 
@@ -83,7 +100,8 @@ public class MetaTagsTestCases : IEnumerable
             new Dictionary<string, string>
             {
                 { "es", $"{_baseUrl}/es/donde-dormir" },
-                { "en", $"{_baseUrl}/en/where-to-sleep" }
+                { "en", $"{_baseUrl}/en/where-to-sleep" },
+                { "x-default", $"{_baseUrl}/es/donde-dormir" }
             }
         );
 
@@ -93,7 +111,8 @@ public class MetaTagsTestCases : IEnumerable
             new Dictionary<string, string>
             {
                 { "es", $"{_baseUrl}/es/donde-dormir" },
-                { "en", $"{_baseUrl}/en/where-to-sleep" }
+                { "en", $"{_baseUrl}/en/where-to-sleep" },
+                { "x-default", $"{_baseUrl}/es/donde-dormir" }
             }
         );
 
@@ -113,7 +132,8 @@ public class MetaTagsTestCases : IEnumerable
                 new Dictionary<string, string>
                 {
                     { "es", $"{_baseUrl}/es/blog/{post.Slug}" },
-                    { "en", $"{_baseUrl}/en/blog/{enPosts[post.Name].Slug}" }
+                    { "en", $"{_baseUrl}/en/blog/{enPosts[post.Name].Slug}" },
+                    { "x-default", $"{_baseUrl}/es/blog/{post.Slug}" }
                 }
             );
         }
@@ -126,7 +146,8 @@ public class MetaTagsTestCases : IEnumerable
                 new Dictionary<string, string>
                 {
                     { "es", $"{_baseUrl}/es/blog/{esPosts[post.Name].Slug}" },
-                    { "en", $"{_baseUrl}/en/blog/{post.Slug}" }
+                    { "en", $"{_baseUrl}/en/blog/{post.Slug}" },
+                    { "x-default", $"{_baseUrl}/es/blog/{esPosts[post.Name].Slug}" }
                 }
             );
         }
@@ -147,7 +168,8 @@ public class MetaTagsTestCases : IEnumerable
                 new Dictionary<string, string>
                 {
                     { "es", $"{_baseUrl}/es/{page.Slug}" },
-                    { "en", $"{_baseUrl}/en/{enPages[page.Name].Slug}" }
+                    { "en", $"{_baseUrl}/en/{enPages[page.Name].Slug}" },
+                    { "x-default", $"{_baseUrl}/es/{page.Slug}" }
                 }
             );
         }
@@ -160,7 +182,8 @@ public class MetaTagsTestCases : IEnumerable
                 new Dictionary<string, string>
                 {
                     { "es", $"{_baseUrl}/es/{esPages[page.Name].Slug}" },
-                    { "en", $"{_baseUrl}/en/{page.Slug}" }
+                    { "en", $"{_baseUrl}/en/{page.Slug}" },
+                    { "x-default", $"{_baseUrl}/es/{esPages[page.Name].Slug}" }
                 }
             );
         }
