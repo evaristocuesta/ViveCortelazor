@@ -12,7 +12,7 @@ Discover local bars and restaurants in the **[where to eat in Cortelazor](/en/wh
 
 One of the most important cultural events is the **[National Open-Air Painting Competition of Cortelazor](/en/national-open-air-painting-competition-cortelazor)**, which each year transforms the village into an open-air museum and attracts artists from all over Spain.
 
-Patron saint festivals and other celebrations keep the community spirit alive. You can follow news and events in the **[Cortelazor blog](/en/blog)**.
+Patron saint festivals and other celebrations keep the community spirit alive. Discover traditions such as the **[Fiesta del Chopo](/en/chopo-festival)** and check the **[events calendar in what to do in Cortelazor](/en/what-to-do)**.
 
 ![Gastronomy of Cortelazor](/images/what-to-do/cortelazor.jpg)
 

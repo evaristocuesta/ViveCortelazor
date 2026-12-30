@@ -34,7 +34,7 @@ Su carta gira en torno a los **derivados del cerdo ibérico criado en la dehesa*
 
 Los **postres caseros** varían según la época del año y se elaboran de forma artesanal, con mimo y tradición. En verano, podrás disfrutar además de una **terraza con chiringuito y piscina**, con unas **vistas espectaculares a la sierra**, que lo convierten en un lugar perfecto para relajarse y saborear la vida.
 
-Además, **ofrecen alojamiento** y **celebran todo tipo de eventos**, convirtiéndose en un espacio completo para disfrutar de Cortelazor al máximo.
+Además, **ofrecen alojamiento** —consulta más opciones en [**dónde dormir en Cortelazor**](/es/donde-dormir)— y **celebran todo tipo de eventos**, convirtiéndose en un espacio completo para disfrutar de Cortelazor al máximo.
 
 🔗 [Facebook de Mesón El Matadero](https://www.facebook.com/elmataderocortelazor)
 
@@ -55,4 +55,4 @@ El mesón forma parte de la **Finca El Chaparral**, que cuenta con **apartamento
 
 ---
 
-¿Con ganas de probarlo todo? En **Cortelazor la Real**, el sabor de la sierra te espera en cada mesa.
+¿Con ganas de probarlo todo? En **Cortelazor la Real**, el sabor de la sierra te espera en cada mesa. Descubre también [**qué hacer en Cortelazor**](/es/que-hacer) y [**dónde dormir**](/es/donde-dormir) para completar tu escapada.

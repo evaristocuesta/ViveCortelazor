@@ -12,7 +12,7 @@ Descubre bares y restaurantes en la sección **[dónde comer en Cortelazor](/es/
 
 Uno de los acontecimientos culturales más destacados es el **[Certamen Nacional de Pintura al Aire Libre de Cortelazor](/es/certamen-nacional-pintura-aire-libre-cortelazor)**, que cada año transforma el pueblo en un museo al aire libre y atrae a artistas de toda España.
 
-Las fiestas patronales y otras celebraciones mantienen vivo el carácter comunitario del municipio. Puedes seguir la actualidad y los eventos en el **[blog de Cortelazor](/es/blog)**.
+Las fiestas patronales y otras celebraciones mantienen vivo el carácter comunitario del municipio. Descubre tradiciones como la **[Fiesta del Chopo](/es/fiesta-del-chopo)** y consulta la **[agenda de eventos en qué hacer en Cortelazor](/es/que-hacer)**.
 
 **![Gastronomía de Cortelazor](/images/what-to-do/cortelazor.jpg)**
 

@@ -35,6 +35,6 @@ Another symbol of the town is its **centennial elm**, where town council meeting
 
 ### Cortelazor Today
 
-Today, [**Cortelazor la Real**](/en) maintains its traditional essence and natural beauty, attracting visitors seeking tranquility and contact with nature. Its privileged location makes it an ideal destination for [**hiking**](/en/hiking) and rural tourism. Its economy remains based on livestock farming and tourism, solidifying its status as a hidden treasure in the Sierra de Huelva.
+Today, [**Cortelazor la Real**](/en) maintains its traditional essence and natural beauty, attracting visitors seeking tranquility and contact with nature. Its privileged location makes it an ideal destination for [**hiking**](/en/hiking) and [rural tourism](/en/where-to-sleep). Its economy remains based on livestock farming and tourism, solidifying its status as a hidden treasure in the Sierra de Huelva.
 
-With a fascinating historical legacy and an unparalleled environment, [**Cortelazor la Real**](/en) continues to be an essential destination for those wishing to experience authentic life in the Sierra de Aracena.
+With a fascinating historical legacy and an unparalleled environment, [**Cortelazor la Real**](/en) continues to be an essential destination for those wishing to experience authentic life in the Sierra de Aracena. Discover also [**what to do in Cortelazor**](/en/what-to-do), [**where to eat**](/en/where-to-eat) and [**where to sleep**](/en/where-to-sleep) to plan your visit.
