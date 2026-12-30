@@ -208,6 +208,11 @@ public class SiteCrawlTests
             foreach (var (url, result) in results)
             {
                 List<int> expectedStatusCodes = [200, 202];
+                if (!url.StartsWith(Site.BaseUrl, StringComparison.OrdinalIgnoreCase))
+                {
+                    expectedStatusCodes.Add(429);
+                }
+
                 if (LinksHttpErrors.TryGetValue(url, out int statusCode))
                 {
                     expectedStatusCodes.Add(statusCode);
