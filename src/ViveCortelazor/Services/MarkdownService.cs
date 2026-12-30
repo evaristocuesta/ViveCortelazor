@@ -1,5 +1,6 @@
 ﻿using Markdig;
 using Markdig.Renderers;
+using System.Text.RegularExpressions;
 
 namespace ViveCortelazor.Services;
 
@@ -37,6 +38,15 @@ public class MarkdownService : IMarkdownService
 
         var document = Markdown.Parse(markdown, _pipeline);
         renderer.Render(document);
-        return writer.ToString();
+        return AddImageLoadingAttributes(writer.ToString());
+    }
+
+    private static string AddImageLoadingAttributes(string html)
+    {
+        return Regex.Replace(
+            html,
+            "<img\\b(?![^>]*\\bloading=)([^>]*?)(\\s*/?>)",
+            "<img loading=\"lazy\" decoding=\"async\"$1$2",
+            RegexOptions.IgnoreCase);
     }
 }
