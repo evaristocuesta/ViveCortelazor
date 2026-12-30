@@ -55,6 +55,32 @@ public class ViveCortelazorTests : PageTest
         }
     }
 
+    [Test]
+    [TestCase("page-no-exists")]
+    public async Task NotFoundPageIsNoIndex(string url)
+    {
+        await Page.GotoAsync(url);
+
+        var robots = await Page.GetAttributeAsync("meta[name='robots']", "content");
+        Assert.That(robots, Is.EqualTo("noindex,follow"), $"Robots meta mismatch for {url}");
+
+        var canonicalCount = await Page.Locator("link[rel='canonical']").CountAsync();
+        Assert.That(canonicalCount, Is.Zero, $"Canonical link should not be rendered for {url}");
+    }
+
+    [Test]
+    [TestCase("es/privacidad")]
+    [TestCase("en/privacy")]
+    [TestCase("es/cookies")]
+    [TestCase("en/cookies")]
+    public async Task PrivatePagesAreNoIndexFollow(string url)
+    {
+        await Page.GotoAsync(url);
+
+        var robots = await Page.GetAttributeAsync("meta[name='robots']", "content");
+        Assert.That(robots, Is.EqualTo("noindex,follow"), $"Robots meta mismatch for {url}");
+    }
+
     [TestCase("", "en", "lang-en")]
     [TestCase("", "es", "lang-es")]
     [TestCase("es", "en", "lang-en")]
