@@ -9,6 +9,7 @@ public sealed class SharedHttpClient : IAsyncDisposable
 {
     private readonly HttpClient _client;
     private readonly ConcurrentDictionary<string, Task<HttpResult>> _cache = new(StringComparer.Ordinal);
+    private readonly ConcurrentDictionary<string, SemaphoreSlim> _hostSemaphores = new(StringComparer.OrdinalIgnoreCase);
     private readonly SemaphoreSlim _semaphore;
     private int _requestCount;
 
@@ -48,40 +49,51 @@ public sealed class SharedHttpClient : IAsyncDisposable
 
     private async Task FetchAsync(string url, TaskCompletionSource<HttpResult> completion)
     {
-        await _semaphore.WaitAsync();
+        string host = Uri.TryCreate(url, UriKind.Absolute, out Uri? uri) ? uri.Host : url;
+        SemaphoreSlim hostSemaphore = _hostSemaphores.GetOrAdd(host, _ => new SemaphoreSlim(1, 1));
+
+        await hostSemaphore.WaitAsync();
         try
         {
-            for (int attempt = 0; attempt < 2; attempt++)
+            await _semaphore.WaitAsync();
+            try
             {
-                try
+                for (int attempt = 0; attempt < 2; attempt++)
                 {
-                    Interlocked.Increment(ref _requestCount);
-                    using HttpResponseMessage response = await _client.GetAsync(url);
-                    int status = (int)response.StatusCode;
+                    try
+                    {
+                        Interlocked.Increment(ref _requestCount);
+                        using HttpResponseMessage response = await _client.GetAsync(url);
+                        int status = (int)response.StatusCode;
 
-                    if (status >= 500 && attempt == 0)
+                        if ((status >= 500 || status == 429) && attempt == 0)
+                        {
+                            await Task.Delay(status == 429 ? 1000 : 500);
+                            continue;
+                        }
+
+                        completion.SetResult(new HttpResult(status));
+                        return;
+                    }
+                    catch (Exception) when (attempt == 0)
                     {
                         await Task.Delay(500);
-                        continue;
                     }
-
-                    completion.SetResult(new HttpResult(status));
-                    return;
+                    catch (Exception ex)
+                    {
+                        completion.TrySetResult(new HttpResult(0, ex.Message));
+                        return;
+                    }
                 }
-                catch (Exception) when (attempt == 0)
-                {
-                    await Task.Delay(500);
-                }
-                catch (Exception ex)
-                {
-                    completion.TrySetResult(new HttpResult(0, ex.Message));
-                    return;
-                }
+            }
+            finally
+            {
+                _semaphore.Release();
             }
         }
         finally
         {
-            _semaphore.Release();
+            hostSemaphore.Release();
         }
     }
 
@@ -89,6 +101,11 @@ public sealed class SharedHttpClient : IAsyncDisposable
     {
         _client.Dispose();
         _semaphore.Dispose();
+        foreach (SemaphoreSlim hostSemaphore in _hostSemaphores.Values)
+        {
+            hostSemaphore.Dispose();
+        }
+
         return ValueTask.CompletedTask;
     }
 }
