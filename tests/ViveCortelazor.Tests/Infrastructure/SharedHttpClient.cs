@@ -3,7 +3,11 @@ using System.Net;
 
 namespace ViveCortelazor.Tests.Infrastructure;
 
-public sealed record HttpResult(int StatusCode, string? Error = null);
+public sealed record HttpResult(
+    int StatusCode,
+    string? Error = null,
+    string? ContentType = null,
+    byte[]? ContentPrefix = null);
 
 public sealed class SharedHttpClient : IAsyncDisposable
 {
@@ -72,7 +76,22 @@ public sealed class SharedHttpClient : IAsyncDisposable
                             continue;
                         }
 
-                        completion.SetResult(new HttpResult(status));
+                        byte[]? contentPrefix = null;
+                        if (status >= 200 && status < 300)
+                        {
+                            await using Stream stream = await response.Content.ReadAsStreamAsync();
+                            byte[] buffer = new byte[64];
+                            int bytesRead = await stream.ReadAsync(buffer);
+                            if (bytesRead > 0)
+                            {
+                                contentPrefix = buffer[..bytesRead];
+                            }
+                        }
+
+                        completion.SetResult(new HttpResult(
+                            status,
+                            ContentType: response.Content.Headers.ContentType?.MediaType,
+                            ContentPrefix: contentPrefix));
                         return;
                     }
                     catch (Exception) when (attempt == 0)

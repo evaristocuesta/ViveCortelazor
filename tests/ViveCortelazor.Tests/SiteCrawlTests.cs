@@ -170,6 +170,13 @@ public class SiteCrawlTests
                 }
 
                 Assert.That(result.StatusCode, Is.EqualTo(200), $"{url} does not exist (Status code: {result.StatusCode}).");
+                if (result.StatusCode != 200)
+                {
+                    continue;
+                }
+
+                Assert.That(result.ContentType, Does.StartWith("image/"), $"{url} does not have an image content type ({result.ContentType}).");
+                Assert.That(HasValidImageSignature(url, result), Is.True, $"{url} is not a valid image file.");
             }
         });
     }
@@ -279,6 +286,48 @@ public class SiteCrawlTests
                     $"Home {homeUrl} contains blog links: {string.Join(", ", blogLinks)}");
             }
         });
+    }
+
+    private static bool HasValidImageSignature(string url, HttpResult result)
+    {
+        string extension = Path.GetExtension(new Uri(url).AbsolutePath).ToLowerInvariant();
+        byte[] prefix = result.ContentPrefix ?? [];
+
+        return extension switch
+        {
+            ".jpg" or ".jpeg" => prefix.Length >= 3
+                && prefix[0] == 0xFF
+                && prefix[1] == 0xD8
+                && prefix[2] == 0xFF,
+            ".png" => prefix.Length >= 8
+                && prefix[0] == 0x89
+                && prefix[1] == 0x50
+                && prefix[2] == 0x4E
+                && prefix[3] == 0x47
+                && prefix[4] == 0x0D
+                && prefix[5] == 0x0A
+                && prefix[6] == 0x1A
+                && prefix[7] == 0x0A,
+            ".webp" => prefix.Length >= 12
+                && prefix[0] == (byte)'R'
+                && prefix[1] == (byte)'I'
+                && prefix[2] == (byte)'F'
+                && prefix[3] == (byte)'F'
+                && prefix[8] == (byte)'W'
+                && prefix[9] == (byte)'E'
+                && prefix[10] == (byte)'B'
+                && prefix[11] == (byte)'P',
+            ".gif" => prefix.Length >= 6
+                && prefix[0] == (byte)'G'
+                && prefix[1] == (byte)'I'
+                && prefix[2] == (byte)'F',
+            ".ico" => prefix.Length >= 4
+                && prefix[0] == 0x00
+                && prefix[1] == 0x00
+                && prefix[2] == 0x01
+                && prefix[3] == 0x00,
+            _ => true
+        };
     }
 
     private static JsonDocument GetStructuredData(string url)
