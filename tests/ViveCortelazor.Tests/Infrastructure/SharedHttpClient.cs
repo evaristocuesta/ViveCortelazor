@@ -6,7 +6,6 @@ namespace ViveCortelazor.Tests.Infrastructure;
 public sealed record HttpResult(
     int StatusCode,
     string? Error = null,
-    string? ContentType = null,
     byte[]? ContentPrefix = null);
 
 public sealed class SharedHttpClient : IAsyncDisposable
@@ -90,7 +89,6 @@ public sealed class SharedHttpClient : IAsyncDisposable
 
                         completion.SetResult(new HttpResult(
                             status,
-                            ContentType: response.Content.Headers.ContentType?.MediaType,
                             ContentPrefix: contentPrefix));
                         return;
                     }
