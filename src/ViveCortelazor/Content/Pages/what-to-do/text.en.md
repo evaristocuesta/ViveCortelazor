@@ -43,7 +43,7 @@ The festive calendar of [**Cortelazor la Real**](/en) is filled with traditional
 - **Pilgrimage of the Virgen de la Coronada (second Sunday of May)**: A procession in honor of the village's patron saint, accompanied by community gatherings and festive events.
 
 ### June
-- [**Festivities in Honor of Saint John**](/en/blog/chopo-festival) - [**Fiesta del Chopo**](/en/blog/chopo-festival) (weekend around June 24th): A poplar tree is cut in the countryside and transported to the village, where it is raised on the church tower as a festive symbol.
+- [**Festivities in Honor of Saint John and the Fiesta del Chopo**](/en/chopo-festival) (weekend around June 24th): A poplar tree is cut in the countryside and transported to the village, where it is raised on the church tower as a festive symbol.
 
 ### July
 - **Cultural Week**: Held in the third week of July, this week is filled with cultural and sporting activities for all age groups, including concerts, crafts, lectures, and more.
@@ -64,4 +64,4 @@ The [**gastronomy of Cortelazor la Real**](/en/where-to-eat) is a true reflectio
 
 ## Enjoy Cortelazor
 
-Whether you're exploring its trails, discovering its monuments, participating in its festivities, or [**indulging in its gastronomy**](/en/where-to-eat), [**Cortelazor la Real**](/en) offers a unique experience. Immerse yourself in the magic of this charming village and discover everything it has to offer.
+Whether you're exploring its trails, discovering its monuments, participating in its festivities, or [**indulging in its gastronomy**](/en/where-to-eat), [**Cortelazor la Real**](/en) offers a unique experience. Immerse yourself in the magic of this charming village and discover everything it has to offer. If you are looking for rural accommodation, check [**where to sleep in Cortelazor**](/en/where-to-sleep).

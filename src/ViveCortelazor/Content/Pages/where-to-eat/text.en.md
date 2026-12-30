@@ -33,7 +33,7 @@ Its menu features **Iberian pork from the dehesa**, **select beef**, **garden ve
 
 **Homemade desserts** vary with the seasons and are crafted with care and tradition. In summer, enjoy the **terrace with bar and pool**, offering **spectacular views of the sierra**, making it the perfect place to relax and savor life.
 
-They also **offer lodging** and **host all kinds of events**, making it a complete experience to enjoy **Cortelazor** to the fullest.
+They also **offer lodging** —check more options in [**where to sleep in Cortelazor**](/en/where-to-sleep)— and **host all kinds of events**, making it a complete experience to enjoy **Cortelazor** to the fullest.
 
 🔗 [Mesón El Matadero Facebook](https://www.facebook.com/elmataderocortelazor)
 
@@ -53,4 +53,4 @@ The mesón is part of the **Finca El Chaparral**, which offers **rustic apartmen
 
 ---
 
-Ready to taste it all? In **Cortelazor la Real**, the flavor of the Sierra awaits you at every table.
+Ready to taste it all? In **Cortelazor la Real**, the flavor of the Sierra awaits you at every table. Discover also [**what to do in Cortelazor**](/en/what-to-do) and [**where to sleep**](/en/where-to-sleep) to complete your getaway.

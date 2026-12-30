@@ -132,6 +132,9 @@
   <data name="Title" xml:space="preserve">
     <value>Rural accommodation in Cortelazor - Sierra de Aracena</value>
   </data>
+  <data name="Intro" xml:space="preserve">
+    <value>Beyond a good night's rest, Cortelazor offers a chance to explore its [**history**](/en/history), follow its [**hiking**](/en/hiking) trails, enjoy its [**gastronomy**](/en/where-to-eat) and discover [**what to do in the village**](/en/what-to-do).</value>
+  </data>
   <data name="Where to sleep" xml:space="preserve">
     <value>Where to sleep in Cortelazor</value>
   </data>
