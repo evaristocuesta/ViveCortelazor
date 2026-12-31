@@ -54,6 +54,7 @@ if (args.HasSsgArg())
     builder.Services.AddSingleton<IStaticResourcesInfoProvider>(new StaticResourcesInfoProvider());
 }
 
+builder.Services.AddSingleton<ImageVersionService>();
 builder.Services.AddSingleton<IMarkdownService, MarkdownService>();
 builder.Services.AddSingleton<IContentService, ContentService>();
 builder.Services.AddSingleton<IAccommodationService, AccommodationService>();

@@ -1,4 +1,5 @@
-﻿@inject IViewLocalizer Localizer
+﻿@using ViveCortelazor.Extensions
+@inject IViewLocalizer Localizer
 
 <!-- Cookie Consent Banner -->
 <div data-nosnippet id="cookieConsentBanner">
@@ -39,5 +40,5 @@
 
 <!-- Minimized Banner Button -->
 <div data-nosnippet id="minimizedConsentBanner">
-    <img alt="@Localizer["Cookies settings"]" src="~/images/cookie-color.svg" />
+    <img alt="@Localizer["Cookies settings"]" src="@Url.VersionedContent("~/images/cookie-color.svg")" />
 </div>

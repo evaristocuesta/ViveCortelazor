@@ -7,9 +7,12 @@ namespace ViveCortelazor.Services;
 public class MarkdownService : IMarkdownService
 {
     private readonly MarkdownPipeline _pipeline;
+    private readonly ImageVersionService _imageVersionService;
 
-    public MarkdownService()
+    public MarkdownService(ImageVersionService imageVersionService)
     {
+        _imageVersionService = imageVersionService;
+
         var builder = new MarkdownPipelineBuilder()
             .UseAdvancedExtensions()
             .UseBootstrap();
@@ -38,15 +41,31 @@ public class MarkdownService : IMarkdownService
 
         var document = Markdown.Parse(markdown, _pipeline);
         renderer.Render(document);
-        return AddImageLoadingAttributes(writer.ToString());
+        return ProcessImageTags(writer.ToString());
     }
 
-    private static string AddImageLoadingAttributes(string html)
+    private string ProcessImageTags(string html)
     {
         return Regex.Replace(
             html,
-            "<img\\b(?![^>]*\\bloading=)([^>]*?)(\\s*/?>)",
-            "<img loading=\"lazy\" decoding=\"async\"$1$2",
+            "<img\\b[^>]*>",
+            imageMatch =>
+            {
+                string tag = imageMatch.Value;
+
+                if (!Regex.IsMatch(tag, "\\bloading=", RegexOptions.IgnoreCase))
+                {
+                    tag = Regex.Replace(tag, "^<img\\b", "<img loading=\"lazy\" decoding=\"async\"", RegexOptions.IgnoreCase);
+                }
+
+                tag = Regex.Replace(
+                    tag,
+                    "(?<prefix>\\bsrc\\s*=\\s*[\"']?)(?<url>[^\"'\\s>]+)",
+                    srcMatch => $"{srcMatch.Groups["prefix"].Value}{_imageVersionService.VersionedUrl(srcMatch.Groups["url"].Value)}",
+                    RegexOptions.IgnoreCase);
+
+                return tag;
+            },
             RegexOptions.IgnoreCase);
     }
 }

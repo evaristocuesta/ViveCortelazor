@@ -5,7 +5,7 @@
     <div class="row">
         <div class="col-md-12 d-flex justify-content-center">
             <a class="nav-link" href="/@ViewContext.GetLang()/blog/@Model.Slug">
-                <img src="@Model.Image" class="img-fluid post-image rounded" alt="@Model.Title" width="@Model.ImageWidth.Trim()" height="@Model.ImageHeight.Trim()" loading="lazy" decoding="async">
+                <img src="@Url.VersionedContent(Model.Image)" class="img-fluid post-image rounded" alt="@Model.Title" width="@Model.ImageWidth.Trim()" height="@Model.ImageHeight.Trim()" loading="lazy" decoding="async">
             </a>
         </div>
     </div>

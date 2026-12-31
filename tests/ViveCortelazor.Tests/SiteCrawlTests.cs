@@ -141,7 +141,7 @@ public class SiteCrawlTests
             Does.StartWith(post.Date.ToString("yyyy-MM-dd")));
         Assert.That(
             article.GetProperty("image").EnumerateArray().Single().GetString(),
-            Is.EqualTo($"{baseUrl}{post.Image}"));
+            Does.StartWith($"{baseUrl}{post.Image}?v="));
 
         var breadcrumb = GetStructuredDataNode(document, "BreadcrumbList");
         var items = breadcrumb.GetProperty("itemListElement").EnumerateArray().ToList();
