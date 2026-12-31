@@ -36,7 +36,7 @@
     bool isErrorPage = "Error".Equals(action);
 
     string host = WebSettings.Value.Host.TrimEnd('/');
-    string currentCanonical = isErrorPage
+    string currentCanonical = isErrorPage || chooseLanguage
         ? string.Empty
         : Url.Canonical(host, routeData, CultureInfo.CurrentCulture.Name);
     string esCanonical = chooseLanguage ? $"{host}/es" : Url.Canonical(host, routeData, "es");
@@ -148,7 +148,10 @@
     <meta name="robots" content="@robots">
 }
 <!-- Icon-->
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="~/images/fox.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 @if (!string.IsNullOrEmpty(currentCanonical))
 {
     <!-- Canonical-->

@@ -29,9 +29,9 @@ public class RedirectionInProduction : PageTest
     }
 
     [Test]
-    [TestCase("https://www.vivecortelazor.es", "es-ES", "https://www.vivecortelazor.es/")]
-    [TestCase("https://www.vivecortelazor.es", "en-GB", "https://www.vivecortelazor.es/")]
-    [TestCase("https://www.vivecortelazor.es", "fr-FR", "https://www.vivecortelazor.es/")]
+    [TestCase("https://www.vivecortelazor.es", "es-ES", "https://www.vivecortelazor.es/es")]
+    [TestCase("https://www.vivecortelazor.es", "en-GB", "https://www.vivecortelazor.es/es")]
+    [TestCase("https://www.vivecortelazor.es", "fr-FR", "https://www.vivecortelazor.es/es")]
     public async Task BotRedirectedTo(string url, string language, string urlExpected)
     {
         var context = await Browser.NewContextAsync(new()
@@ -54,7 +54,7 @@ public class RedirectionInProduction : PageTest
     }
 
     [Test]
-    [TestCase("https://www.vivecortelazor.es", "https://www.vivecortelazor.es/", "https://www.vivecortelazor.es/es", "https://www.vivecortelazor.es/en")]
+    [TestCase("https://www.vivecortelazor.es", "https://www.vivecortelazor.es/es", "https://www.vivecortelazor.es/es", "https://www.vivecortelazor.es/en")]
     public async Task VerifyMetaTagsWithBots(string url, string expectedCanonical, string expectedAlternateEs, string expectedAlternateEn)
     {
         var context = await Browser.NewContextAsync(new()

@@ -83,7 +83,6 @@ public class SiteCrawlTests
     }
 
     [Test]
-    [TestCase("")]
     [TestCase("es")]
     [TestCase("en")]
     public void HomeHasStructuredData(string url)
