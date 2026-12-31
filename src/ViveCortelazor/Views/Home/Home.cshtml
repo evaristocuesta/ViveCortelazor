@@ -6,7 +6,7 @@
     ViewData["Image"] = "/images/carousel/cortelazor1.jpg";
     ViewData["ImageWidth"] = "1920";
     ViewData["ImageHeight"] = "1080";
-    ViewData["Robots"] = "all";
+    ViewData["Robots"] = "noindex,follow";
 }
 
 <div class="carousel-header">
@@ -16,7 +16,7 @@
         </div>
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img loading="lazy" src="~/images/carousel/cortelazor1.jpg" class="img-fluid" alt="Cortelazor la Real">
+                <img src="~/images/carousel/cortelazor1.jpg" class="img-fluid" alt="Cortelazor la Real" width="1920" height="1080" fetchpriority="high" decoding="async">
                 <div class="carousel-caption">
                     <div class="container">
                         <div class="row">
