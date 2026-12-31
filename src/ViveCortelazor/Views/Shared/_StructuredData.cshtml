@@ -6,8 +6,10 @@
 @using Microsoft.Extensions.Options
 @using ViveCortelazor.Extensions
 @using ViveCortelazor.Options
+@using ViveCortelazor.Services
 
 @inject IOptions<WebSettings> WebSettings
+@inject ImageVersionService ImageVersion
 
 @functions {
     private string? GetViewDataString(string key)
@@ -59,7 +61,7 @@
             ? string.Empty
             : image.StartsWith("http", StringComparison.OrdinalIgnoreCase)
                 ? image
-                : $"{host}{image}";
+                : $"{host}{ImageVersion.VersionedUrl(image)}";
         DateOnly? publishedDate = ViewData["PublishedDate"] is DateOnly date ? date : null;
         string? publishedTime = publishedDate?
             .ToDateTime(TimeOnly.MinValue, DateTimeKind.Utc)
@@ -144,7 +146,7 @@
                     ["logo"] = new Dictionary<string, object>
                     {
                         ["@type"] = "ImageObject",
-                        ["url"] = $"{host}/images/fox.svg"
+                        ["url"] = $"{host}{ImageVersion.VersionedUrl("/images/fox.svg")}"
                     }
                 },
                 ["isPartOf"] = new Dictionary<string, object>

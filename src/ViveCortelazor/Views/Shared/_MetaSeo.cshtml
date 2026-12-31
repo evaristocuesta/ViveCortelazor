@@ -3,8 +3,10 @@
 @using Microsoft.Extensions.Options
 @using ViveCortelazor.Extensions
 @using ViveCortelazor.Options
+@using ViveCortelazor.Services
 
 @inject IOptions<WebSettings> WebSettings
+@inject ImageVersionService ImageVersion
 
 @functions {
     private string? GetViewDataString(string key)
@@ -47,7 +49,7 @@
         ? string.Empty
         : image.StartsWith("http", StringComparison.OrdinalIgnoreCase)
             ? image
-            : $"{host}{image}";
+            : $"{host}{ImageVersion.VersionedUrl(image)}";
     string twitterCard = imageUrl.Length > 0 ? "summary_large_image" : "summary";
 
     string ogType = GetViewDataString("OgType") ?? "website";
@@ -149,7 +151,7 @@
 }
 <!-- Icon-->
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="~/images/fox.svg">
+<link rel="icon" type="image/svg+xml" href="@Url.VersionedContent("~/images/fox.svg")">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 @if (!string.IsNullOrEmpty(currentCanonical))

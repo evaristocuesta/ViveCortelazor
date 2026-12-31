@@ -64,7 +64,7 @@
         <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
             <div class="offcanvas-header">
                 <a class="navbar-brand" href="@Url.RouteUrl($"{ViewContext.GetLang()}/index")">
-                    <img class="logo-navbar" src="~/images/fox.svg" alt="Cortelazor - Sierra de Aracena" />
+                    <img class="logo-navbar" src="@Url.VersionedContent("~/images/fox.svg")" alt="Cortelazor - Sierra de Aracena" />
                     Vive Cortelazor
                 </a>
                 <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
