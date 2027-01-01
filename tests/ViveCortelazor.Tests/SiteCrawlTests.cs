@@ -26,7 +26,7 @@ public class SiteCrawlTests
     }
 
     [Test]
-    [TestCase("", "Vive Cortelazor - Sierra de Aracena")]
+    [TestCase("", "Cortelazor la Real, Sierra de Aracena - Vive Cortelazor")]
     [TestCase("es", "Cortelazor la Real, Sierra de Aracena - Vive Cortelazor")]
     [TestCase("en", "Cortelazor la Real, Sierra de Aracena - Vive Cortelazor")]
     [TestCase("es/privacidad", "Política de privacidad - Vive Cortelazor")]
