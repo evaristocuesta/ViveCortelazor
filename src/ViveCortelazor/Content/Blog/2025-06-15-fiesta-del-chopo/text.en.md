@@ -1,68 +1,50 @@
-﻿The festivities in honor of **San Juan Bautista**, patron saint of Cortelazor, represent one of the most special moments of the year in our village. From **June 20th to 22nd**, the streets are filled with music, tradition, and the community spirit that characterizes us.
+﻿The 2025 edition of the San Juan Bautista festivities in Cortelazor took place from **June 20th to 22nd**, with a programme combining the Chopo ritual, religious acts, music and local gastronomy.
 
-## The Chopo Festival
+If you want to learn about the meaning of this tradition and how the ritual unfolds, visit the [**Fiesta del Chopo in Cortelazor**](/en/chopo-festival) page.
 
 ![Fiesta del Chopo Cortelazor](/images/blog/2025-06-15-fiesta-del-chopo/cartel.jpg)
 
-### The Heart of Our Traditions
-
-The **Chopo Festival** is undoubtedly the most emblematic event of these celebrations. This tradition of Celtic origin is celebrated coinciding with the summer solstice night, keeping alive a custom that connects us with our deepest roots.
-
-### The Chopo Ritual
-
-The festivity begins with a **community excursion** to the forests surrounding our village, where grows the protagonist of the celebration: the tallest poplar tree we can find. These majestic trees, which grow on the banks of rivers and streams, are carefully selected by the participants.
-
-Once the perfect tree is chosen, **it is felled with an axe** following ancestral tradition. But here comes the most exciting part: **carrying the poplar on our shoulders** to the center of the village. This journey becomes a true mobile celebration, enlivened with music, dances, and the contagious joy of all participants.
-
-The final destination of the poplar is the **church tower**, where it is placed as a symbol of renewal and celebration, thus marking the official beginning of the patron saint festivities.
-
-## 2025 Festival Program
+## 2025 Patron Saint Festival Programme
 
 ### Friday, June 20th - 8:00 PM
-- **Religious service and mass** dedicated to Patron Saint San Juan Bautista, officiated by parish priest Fr. Marco Antonio Araiza Asencio
-- Performance by the **Adersa 2 children's choir** from Cortelazor
-- Sale of homemade sweets and patron saint items
+
+- **Religious service and mass** dedicated to Patron Saint San Juan Bautista, officiated by parish priest Fr. Marco Antonio Araiza Asencio.
+- Performance by the **Adersa 2 children's choir** from Cortelazor.
+- Sale of homemade sweets and patron saint items.
 
 ### Saturday, June 21st - Chopo Festival
-- **6:00 PM**: Departure to the poplar from Plaza de Andalucía with refreshing drinks
-- On the return, we'll be accompanied by the **"Pimentada Brass Band"** from the Painting Museum to Plaza de Andalucía
-- Organized by the Most Excellent Town Council of Cortelazor
-- During the evening there will be a **bingo game for the benefit of the brotherhood**
+
+- **6:00 PM**: departure to the poplar from Plaza de Andalucía with refreshing drinks.
+- On the return, the procession was accompanied by the **Pimentada Brass Band** from the Painting Museum to Plaza de Andalucía.
+- Organised by the Most Excellent Town Council of Cortelazor.
+- During the evening, a **bingo game was held for the benefit of the brotherhood**.
 
 ### Sunday, June 22nd - 10:00 AM
-- **Holy mass** in honor of San Juan Bautista and adoration of the Most Holy Sacrament
-- Officiated by parish priest Fr. Marco Antonio Araiza Asencio
-- **Grand procession** of San Juan Bautista and the Most Holy Sacrament
-- Musical accompaniment by the **El Cerro Band**
+
+- **Holy mass** in honour of San Juan Bautista and adoration of the Most Holy Sacrament, officiated by parish priest Fr. Marco Antonio Araiza Asencio.
+- **Grand procession** of San Juan Bautista and the Most Holy Sacrament.
+- Musical accompaniment by the **El Cerro Band**.
 
 ![Fiesta del Chopo Cortelazor](/images/blog/2025-06-15-fiesta-del-chopo/fiestas.jpg)
 
-## Gastronomy and Entertainment
+## Food and Music at the 2025 Edition
 
 ### Mesón El Maño
-During **June 21st and 22nd**, the [**Mesón El Maño**](/en/where-to-eat#meson-el-mano) will offer **special food** to complement the celebrations. A perfect opportunity to taste traditional flavors while enjoying the festivities.
 
-You can savor delicacies like shrimp canapés, picadillo, seasoned peppers, and sardines. And as always, very cold beers!
+On **June 21st and 22nd**, [**Mesón El Maño**](/en/where-to-eat#meson-el-mano) offered **special food** to accompany the festivities. Dishes included shrimp canapés, picadillo, seasoned peppers and sardines, along with very cold beers.
 
 ![Fiesta del Chopo Cortelazor](/images/blog/2025-06-15-fiesta-del-chopo/meson-mano.jpg)
 
 ### Mesón El Matadero - Blues Rock Night
-On **Saturday, June 21st starting at 11:00 PM**, the [**Mesón El Matadero**](/en/where-to-eat#meson-el-matadero) will become the perfect stage for music lovers with the [**concert by blues rock band EX3**](/en/blog/ex3-concert-matadero). An evening that promises rhythm and good music to close the day of celebrations.
+
+On **Saturday, June 21st from 11:00 PM**, [**Mesón El Matadero**](/en/where-to-eat#meson-el-matadero) hosted the [**concert by blues rock band EX3**](/en/blog/ex3-concert-matadero), closing the Chopo day with live music.
 
 ![Fiesta del Chopo Cortelazor](/images/blog/2025-06-07-concierto-ex3-matadero/ex3-matadero.jpg)
 
-## A Celebration for Everyone
+## Practical Information for the 2025 Edition
 
-The festivities of San Juan Bautista in Cortelazor are much more than a religious celebration; they are a moment of **community gathering** where bonds between neighbors are strengthened and traditions are passed down from generation to generation.
+- Official T-shirts were on sale at the Town Hall and in public establishments.
+- All activities were free and open to participation.
+- Comfortable clothing was recommended for taking part in the poplar excursion.
 
-The **Sacramental Brotherhood of Our Lady of Los Remedios and San Juan Bautista** wishes all participants a **happy patron saint festival**, inviting the entire community to be part of this unique celebration.
-
-### Practical Information
-
-- **Official t-shirt sales** at the Town Hall and in public establishments
-- All activities are free and open to participation
-- Comfortable clothing is recommended for the poplar excursion
-
----
-
-**Come and experience the magic of our traditions!** The festivities of San Juan Bautista await you with open arms to be part of this ancestral celebration that renews the spirit of Cortelazor every year.
+The **Sacramental Brotherhood of Our Lady of Los Remedios and San Juan Bautista** invited locals and visitors to join these patron saint festivities, which renew Cortelazor's community spirit every June.
