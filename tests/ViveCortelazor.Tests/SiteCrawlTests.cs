@@ -118,9 +118,28 @@ public class SiteCrawlTests
         using var document = GetStructuredData(url);
         string baseUrl = Site.BaseUrl.TrimEnd('/');
 
+        var organization = GetStructuredDataNode(document, "Organization");
+        Assert.That(organization.GetProperty("name").GetString(), Is.EqualTo("Vive Cortelazor"));
+        Assert.That(organization.GetProperty("url").GetString(), Is.EqualTo($"{baseUrl}/"));
+        Assert.That(
+            organization.GetProperty("logo").GetProperty("url").GetString(),
+            Does.StartWith($"{baseUrl}/images/fox.svg?v="));
+        Assert.That(
+            organization.GetProperty("sameAs").EnumerateArray().Select(item => item.GetString()),
+            Does.Contain("https://www.instagram.com/vivecortelazor/"));
+
         var website = GetStructuredDataNode(document, "WebSite");
         Assert.That(website.GetProperty("name").GetString(), Is.EqualTo("Vive Cortelazor"));
         Assert.That(website.GetProperty("url").GetString(), Is.EqualTo($"{baseUrl}/"));
+        Assert.That(
+            website.GetProperty("publisher").GetProperty("@id").GetString(),
+            Is.EqualTo(organization.GetProperty("@id").GetString()));
+
+        var webPage = GetStructuredDataNode(document, "WebPage");
+        Assert.That(webPage.GetProperty("url").GetString(), Is.EqualTo($"{baseUrl}/{url}"));
+        Assert.That(
+            webPage.GetProperty("isPartOf").GetProperty("@id").GetString(),
+            Is.EqualTo(website.GetProperty("@id").GetString()));
 
         var destination = GetStructuredDataNode(document, "TouristDestination");
         Assert.That(destination.GetProperty("name").GetString(), Is.EqualTo("Cortelazor la Real"));
@@ -149,6 +168,11 @@ public class SiteCrawlTests
         Assert.That(items[0].GetProperty("item").GetString(), Is.EqualTo($"{baseUrl}/{lang}"));
         Assert.That(items[1].GetProperty("name").GetString(), Is.EqualTo(expectedPageName));
         Assert.That(items[1].GetProperty("item").GetString(), Is.EqualTo($"{baseUrl}/{url}"));
+
+        var webPage = GetStructuredDataNode(document, "WebPage");
+        Assert.That(
+            webPage.GetProperty("breadcrumb").GetProperty("@id").GetString(),
+            Is.EqualTo(breadcrumb.GetProperty("@id").GetString()));
     }
 
     [Test]
@@ -170,6 +194,14 @@ public class SiteCrawlTests
         Assert.That(
             article.GetProperty("image").EnumerateArray().Single().GetString(),
             Does.StartWith($"{baseUrl}{post.Image}?v="));
+        Assert.That(
+            article.GetProperty("publisher").GetProperty("@id").GetString(),
+            Is.EqualTo($"{baseUrl}/#organization"));
+
+        var webPage = GetStructuredDataNode(document, "WebPage");
+        Assert.That(
+            webPage.GetProperty("mainEntity").GetProperty("@id").GetString(),
+            Is.EqualTo(article.GetProperty("@id").GetString()));
 
         var breadcrumb = GetStructuredDataNode(document, "BreadcrumbList");
         var items = breadcrumb.GetProperty("itemListElement").EnumerateArray().ToList();
@@ -179,6 +211,62 @@ public class SiteCrawlTests
         Assert.That(items[1].GetProperty("item").GetString(), Is.EqualTo($"{baseUrl}/{lang}/blog"));
         Assert.That(items[2].GetProperty("name").GetString(), Is.EqualTo(post.Title));
         Assert.That(items[2].GetProperty("item").GetString(), Is.EqualTo($"{baseUrl}/{lang}/blog/{post.Slug}"));
+    }
+
+    [Test]
+    [TestCase("es/donde-dormir", "es")]
+    [TestCase("en/where-to-sleep", "en")]
+    public void AccommodationPageHasItemListStructuredData(string url, string lang)
+    {
+        using var document = GetStructuredData(url);
+        var expectedAccommodations = new AccommodationService().GetAccommodations(lang);
+
+        var itemList = GetStructuredDataNode(document, "ItemList");
+        Assert.That(itemList.GetProperty("numberOfItems").GetInt32(), Is.EqualTo(expectedAccommodations.Count));
+
+        var items = itemList.GetProperty("itemListElement").EnumerateArray().ToList();
+        Assert.That(items, Has.Count.EqualTo(expectedAccommodations.Count));
+
+        var firstItem = items[0].GetProperty("item");
+        Assert.That(firstItem.GetProperty("@type").GetString(), Is.EqualTo("LodgingBusiness"));
+        Assert.That(firstItem.GetProperty("name").GetString(), Is.EqualTo(expectedAccommodations[0].Name));
+        Assert.That(firstItem.GetProperty("url").GetString(), Is.EqualTo(expectedAccommodations[0].Url));
+    }
+
+    [Test]
+    public void IndexablePagesHaveValidStructuredData()
+    {
+        List<string> failures = [];
+
+        foreach (var (url, page) in Site.Pages.OrderBy(pair => pair.Key, StringComparer.Ordinal))
+        {
+            if (page.StatusCode != 200 || (page.Robots?.Contains("noindex", StringComparison.OrdinalIgnoreCase) ?? false))
+            {
+                continue;
+            }
+
+            if (page.StructuredData.Count != 1)
+            {
+                failures.Add($"{url}: expected one JSON-LD block, found {page.StructuredData.Count}.");
+                continue;
+            }
+
+            try
+            {
+                using JsonDocument document = JsonDocument.Parse(page.StructuredData[0]);
+                var graph = document.RootElement.GetProperty("@graph").EnumerateArray().ToList();
+                if (graph.Count == 0 || graph.Any(node => !node.TryGetProperty("@type", out _)))
+                {
+                    failures.Add($"{url}: JSON-LD graph is empty or has a node without @type.");
+                }
+            }
+            catch (JsonException exception)
+            {
+                failures.Add($"{url}: invalid JSON-LD ({exception.Message}).");
+            }
+        }
+
+        Assert.That(failures, Is.Empty, string.Join(Environment.NewLine, failures));
     }
 
     [Test]
