@@ -17,6 +17,8 @@ The vibe is friendly and familiar, the service warm, and the prices very reasona
 
 ## Mesón El Maño
 
+![Sierra specialities at Cortelazor](/images/where-to-eat/donde-comer.jpg)
+
 Also located in the town’s main square, **Mesón El Maño** is a great spot to warm up after a [**hike in the Sierra de Aracena**](/en/hiking).
 
 This mesón is well known for its high-quality homemade cooking, made with local products and Iberian meats. Highlights include the **abanico al oloroso**—described by some as “one of the tastiest things they've ever eaten”—**mushroom meatballs, wild mushroom scramble, Iberian pork with homemade fries**, and a fine **selection of cured meats and cheeses**. Also recommended are their **croquettes** and **homemade desserts**.
@@ -26,6 +28,8 @@ Expect friendly, down-to-earth service and affordable prices.
 🔗 [Mesón El Maño Facebook](https://www.facebook.com/MESON-El-MA%C3%91O-719860541365299/)
 
 ## Mesón El Matadero
+
+![Grilled meat and fries at Cortelazor](/images/where-to-eat/donde-comer-01.jpg)
 
 With a name that recalls its origins, **Mesón El Matadero** is set in the town’s old family-run slaughterhouse, now transformed into a cozy and rustic space where traditional cooking takes center stage. Since opening in 2015, it has become a culinary reference in the region thanks to its respect for ingredients and dedication to authentic mountain flavor.
 
@@ -50,6 +54,14 @@ You’ll also find a stunning **infinity saltwater pool**, perfect for relaxing 
 The mesón is part of the **Finca El Chaparral**, which offers **rustic apartments** for up to six people, surrounded by gardens and with terraces that overlook the beautiful landscape. A great option to eat well, rest, and connect with nature.
 
 🔗 [Mesón Los Madroños Facebook](https://www.facebook.com/mesonlosmadronos)
+
+## La Loba
+
+In the Polígono La Loba, next to the Cortelazor municipal swimming pool, is **La Loba**, the new pool bar. Its terrace overlooking the pool and the Sierra de Aracena makes it a perfect stop for a drink or a meal after a swim or a [**hiking route**](/en/hiking).
+
+Its menu brings together the best of **mountain cuisine** and the **sea**: alongside Sierra specialities such as grilled meats, stews and seasonal mushrooms, it serves **fresh fish, seafood** and other maritime specialities. An unusual combination in the area that lets you enjoy a good grilled platter and a fish or seafood dish at the same table.
+
+It is a highly recommended option if you want to eat in Cortelazor without giving up either traditional mountain flavours or the taste of the sea, especially during the pool season.
 
 ---
 
