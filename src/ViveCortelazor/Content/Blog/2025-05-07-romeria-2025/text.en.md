@@ -1,55 +1,43 @@
-﻿From May 7th to 11th, Cortelazor la Real dresses up in celebration to honor its patron saint, **Nuestra Señora de la Coronada**. Five days filled with devotion, tradition, and joy that culminate on Sunday with the long-awaited Pilgrimage.
+﻿The 2025 pilgrimage week in honour of Nuestra Señora de la Coronada ran from **May 7th to 11th**. Over five days, Cortelazor la Real combined religious services, music and community celebrations, ending on Sunday at the Hermitage with the traditional Romería.
 
 ![Pilgrimage Program - Nuestra Señora de la Coronada Cortelazor](/images/blog/2025-05-07-romeria-coronada-2025/romeria-coronada-2025.jpg)
 
-Below is the **full schedule of events**:
+## 2025 Programme
 
-## Wednesday, May 7
+### Wednesday, May 7
 
-**8:30 PM**  
-First triduum mass and floral offering to Nuestra Señora de la Coronada.
+**8:30 PM** — The triduum opens with mass and the floral offering to Our Lady of the Coronada.
 
-## Thursday, May 8
+### Thursday, May 8
 
-**8:30 PM**  
-Second triduum mass and **Proclamation** by sister **Elisabet Pérez Gómez**.
+**8:30 PM** — Second triduum mass and the **Proclamation (Pregón)** delivered by **Elisabet Pérez Gómez**.
 
-## Friday, May 9
+### Friday, May 9
 
-**8:30 PM**  
-Third triduum mass and **changing of the Mayordomo staff**:
-
-* Outgoing: **Lurdes Clemente Sánchez**  
+**8:30 PM** — Third triduum mass and the handover of the Mayordomo staff:
+* Outgoing: **Lurdes Clemente Sánchez**
 * Incoming: **Ana Sánchez Sánchez**
 
-The mass will be sung by the group **"Familia González"** from Los Marines.
+The mass was sung by **"Familia González"** from Los Marines.
 
-## Saturday, May 10
+### Saturday, May 10
 
-**10:00 PM**  
-**Holy Rosary** dedicated to the Blessed Virgen de la Coronada.
+**10:00 PM** — **Holy Rosary** before the Blessed Virgin of the Coronada.
 
-## Sunday, May 11
+### Sunday, May 11 — Pilgrimage day
 
-**7:30 AM**  
-Firework salute and morning reveille by drummer **Félix de Carboneras**.
+**7:30 AM** — Firework salute and "Alegre Diana" performed by drummer **Félix de Carboneras**.
 
-**8:00 AM**  
-Departure of the Simpecado to the Hermitage, accompanied by the brass band **Al Compás**.  
-A minute of silence will be observed at the cemetery.
+**8:00 AM** — The Simpecado leaves for the Hermitage with the brass band **Al Compás**. A minute of silence is observed on passing the cemetery.
 
-**12:00 PM**  
-Arrival of the Simpecado at the Hermitage and **welcome of visiting brotherhoods**.
+**12:00 PM** — Arrival at the Hermitage and welcome to the visiting brotherhoods.
 
-**1:00 PM**  
-**Pilgrimage Mass** officiated by parish priest **Marco Antonio Araiza Ascencio**, sung by the choir **Ntra. Sra. de la Fuente**.  
-Followed by the **procession of the Blessed Virgin**.
+**1:00 PM** — **Pilgrimage Mass** celebrated by parish priest **Marco Antonio Araiza Ascencio**, with singing by the choir **Ntra. Sra. de la Fuente**. The procession of the Blessed Virgin follows.
 
-**6:30 PM**  
-Return of the Simpecado to the village.
+**6:30 PM** — The Simpecado returns to the village.
 
 ---
 
-We invite you to experience this celebration with devotion, joy, and deep respect for our traditions. See you at the Pilgrimage!
+The 2025 Romería was a day of devotion, joy and respect for Cortelazor's traditions. See you at the next edition!
 
 ![Pilgrimage Program - Nuestra Señora de la Coronada Cortelazor](/images/blog/2025-05-07-romeria-coronada-2025/romeria-cortelazor-2025.jpg)

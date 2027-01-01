@@ -1,4 +1,4 @@
-﻿#### Typical Gastronomy of Cortelazor
+﻿### Typical Gastronomy of Cortelazor
 
 The **[gastronomy of Cortelazor](/en/where-to-eat)** is deeply connected to the products of the **Sierra de Aracena**.
 
@@ -8,7 +8,7 @@ The village is considered a **nationally recognized mycological enclave** due to
 
 Discover local bars and restaurants in the **[where to eat in Cortelazor](/en/where-to-eat)** section.
 
-#### Culture and Traditions
+### Culture and Traditions
 
 One of the most important cultural events is the **[National Open-Air Painting Competition of Cortelazor](/en/national-open-air-painting-competition-cortelazor)**, which each year transforms the village into an open-air museum and attracts artists from all over Spain.
 

@@ -1,4 +1,4 @@
-﻿#### What to See and Do in Cortelazor
+﻿### What to See and Do in Cortelazor
 
 If you’re wondering what to see in **Cortelazor**, the answer combines nature, culture, and tradition.
 
@@ -10,7 +10,7 @@ You can find more detailed information about routes and itineraries in the **[hi
 
 ![Hiking in Cortelazor](/images/hiking/hiking.jpg)
 
-#### Hiking and Nature in the Sierra de Huelva
+### Hiking and Nature in the Sierra de Huelva
 
 The natural surroundings of **Cortelazor** are one of its greatest attractions. Holm oaks, cork oaks, and chestnut trees shape a landscape that remains green for much of the year.
 

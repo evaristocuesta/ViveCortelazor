@@ -9,7 +9,7 @@ Este **sábado 21 de junio** no puedes faltar a la apertura de temporada de conc
 
 Además, este día es especial en **Cortelazor** porque [celebramos **la Fiesta del Chopo**](/es/blog/fiesta-del-chopo), una de las fiestas populares más queridas del pueblo. ¿Qué mejor manera de completar la jornada que con música en directo, buena comida y el mejor ambiente?
 
-### Conoce a EX3
+## Conoce a EX3
 
 [**EX3**](https://www.instagram.com/ex3_aracena) es un potente **power trío de rock blues** nacido en Aracena tras la disolución del grupo *Toque de Queda*, con el que grabaron varios EPs disponibles en Spotify.
 
@@ -23,7 +23,7 @@ Si te gusta el blues, el rock y los directos auténticos, no te los puedes perde
 </div>
 <script async src="//www.instagram.com/embed.js"></script>
 
-### [Disfruta también de la gastronomía serrana](/es/donde-comer)
+## [Disfruta también de la gastronomía serrana](/es/donde-comer)
 
 Aprovecha la ocasión para [**cenar en El Matadero**](/es/donde-comer#meson-el-matadero) antes del concierto y [saborear los mejores platos de la **Sierra de Aracena**](/es/donde-comer). En su carta encontrarás:
 
@@ -34,7 +34,7 @@ Aprovecha la ocasión para [**cenar en El Matadero**](/es/donde-comer#meson-el-m
 
 Una [experiencia gastronómica en Cortelazor](/es/donde-comer) que marida a la perfección con una noche de música y fiesta.
 
-### ¡Te esperamos en Cortelazor!
+## ¡Te esperamos en Cortelazor!
 
 Ven con tus amigos, [disfruta de la **Fiesta del Chopo**](/es/que-hacer), saborea la cocina del [**Mesón El Matadero**](/es/donde-comer#meson-el-matadero) y déjate llevar por el mejor **rock and blues** con [**EX3**](https://www.instagram.com/ex3_aracena).
 

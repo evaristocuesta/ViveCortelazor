@@ -1,4 +1,4 @@
-﻿#### Gastronomía típica de Cortelazor
+﻿### Gastronomía típica de Cortelazor
 
 La **[gastronomía de Cortelazor](/es/donde-comer)** está profundamente ligada a los productos de la **Sierra de Aracena**.
 
@@ -8,7 +8,7 @@ El municipio está considerado **enclave micológico de interés nacional** por 
 
 Descubre bares y restaurantes en la sección **[dónde comer en Cortelazor](/es/donde-comer)**.
 
-#### Cultura y tradiciones
+### Cultura y tradiciones
 
 Uno de los acontecimientos culturales más destacados es el **[Certamen Nacional de Pintura al Aire Libre de Cortelazor](/es/certamen-nacional-pintura-aire-libre-cortelazor)**, que cada año transforma el pueblo en un museo al aire libre y atrae a artistas de toda España.
 

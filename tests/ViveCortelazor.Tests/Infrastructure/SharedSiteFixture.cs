@@ -206,6 +206,7 @@ public class SharedSiteFixture
             Robots = snapshot.Robots,
             Alternates = alternates,
             StructuredData = snapshot.StructuredData,
+            Headings = snapshot.Headings,
             Images = snapshot.Images,
             MetaImages = snapshot.MetaImages,
             Css = snapshot.Css,
@@ -325,6 +326,12 @@ public class SharedSiteFixture
             const structuredData = Array.from(document.querySelectorAll('script[type="application/ld+json"]'))
                 .map((script) => script.textContent ?? '');
 
+            const headings = Array.from(document.querySelectorAll('h1, h2, h3, h4, h5, h6'))
+                .map((heading) => ({
+                    level: Number(heading.tagName.substring(1)),
+                    text: (heading.textContent ?? '').replace(/\s+/g, ' ').trim()
+                }));
+
             const alternates = Array.from(document.querySelectorAll("link[rel='alternate'][hreflang]"))
                 .map((link) => ({
                     hreflang: link.getAttribute('hreflang'),
@@ -337,6 +344,7 @@ public class SharedSiteFixture
                 alternates,
                 robots: attr(document.querySelector("meta[name='robots']"), 'content'),
                 structuredData,
+                headings,
                 images: [...new Set(images)],
                 metaImages: [...new Set(metaImages)],
                 css: [...new Set(css)],

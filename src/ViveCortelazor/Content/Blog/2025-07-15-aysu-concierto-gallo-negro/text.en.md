@@ -1,4 +1,4 @@
-﻿### July 18 · El Gallo Negro · Cortelazor la Real
+﻿## July 18 · El Gallo Negro · Cortelazor la Real
 
 ## Global Music Party at El Gallo Negro · July 18
 

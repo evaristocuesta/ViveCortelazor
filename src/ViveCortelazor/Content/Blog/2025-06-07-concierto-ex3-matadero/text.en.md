@@ -9,7 +9,7 @@ This **Saturday, June 21**, don’t miss the opening of the summer concert seaso
 
 This day is also special in **Cortelazor** because we’re celebrating [**Fiesta del Chopo**](/en/blog/chopo-festival), one of the village’s most beloved local festivals. What better way to end the day than with live music, great food, and the best atmosphere?
 
-### Meet EX3
+## Meet EX3
 
 [**EX3**](https://www.instagram.com/ex3_aracena) is a powerful **rock blues power trio** born in Aracena after the breakup of the band *Toque de Queda*, with whom they released several EPs available on Spotify.
 
@@ -23,7 +23,7 @@ If you love blues, rock, and authentic live music, this is a show you can't miss
 </div>
 <script async src="//www.instagram.com/embed.js"></script>
 
-### [Enjoy the local cuisine too](/en/where-to-eat)
+## [Enjoy the local cuisine too](/en/where-to-eat)
 
 Make the most of the evening by [**having dinner at El Matadero**](/en/where-to-eat#meson-el-matadero) before the concert and [savoring the best dishes from the **Sierra de Aracena**](/en/where-to-eat). Their menu features:
 
@@ -34,7 +34,7 @@ Make the most of the evening by [**having dinner at El Matadero**](/en/where-to-
 
 A [culinary experience in Cortelazor](/en/where-to-eat) that pairs perfectly with a night of music and celebration.
 
-### See you in Cortelazor!
+## See you in Cortelazor!
 
 Come with your friends, [enjoy the **Fiesta del Chopo**](/en/what-to-do), taste the cuisine of [**Mesón El Matadero**](/en/where-to-eat#meson-el-matadero), and let yourself be carried away by the best **rock and blues** with [**EX3**](https://www.instagram.com/ex3_aracena).
 

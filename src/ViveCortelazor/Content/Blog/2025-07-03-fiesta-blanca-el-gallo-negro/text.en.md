@@ -2,7 +2,7 @@
 
 ![White party and cumplechévere at El Gallo Negro Cortelazor](/images/blog/2025-07-03-fiesta-blanca-el-gallo-negro/cartel-fiesta-blanca-el-gallo-negro.jpg)
 
-### What to expect?
+## What to expect?
 
 - **Trío Marakatú**  
   Wild Brazilian batucada to get you moving.
@@ -13,7 +13,7 @@
 - **Nachévere and Bistec**  
   Two DJs who will shake the dance floor, along with **surprise guest artists**.
 
-### Dress in white
+## Dress in white
 
 Join us at the **Cortelazor Municipal Pool**, located at **Polígono La Loba, 1A, 21208, Huelva**.  
 Dress in white, bring your party spirit, and get ready for an unforgettable night.
