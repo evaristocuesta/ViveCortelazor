@@ -52,6 +52,22 @@ There is no lint/typecheck/format config; build + tests are the checks.
 - UI strings are localized via suffix-based `.resx` resources (`Resources/Views/...`) and `lang` route value (`es` default, `en`).
 - Add content with `scripts/CreateBlogPost.ps1` or copy an existing folder. Images referenced from markdown/JSON live under `wwwroot/images/...`.
 
+## SEO, indexing and monitoring
+
+Automated SEO coverage in the test suite:
+
+- `SiteCrawlTests`: titles, descriptions, canonical/hreflang/x-default tags, robots meta, structured data, single H1 and sequential heading levels, image/link HTTP checks, and absence of blog links in header/footer.
+- `IndexingTests`: `robots.txt` points to `sitemap.xml`; sitemap contains every expected page/post/pagination URL once and excludes root, privacy and cookie pages.
+- `RedirectionInProduction`: production root redirects for users and bots plus canonical/hreflang tags for bots.
+
+Manual checks after deploying to production:
+
+- Confirm the `Deploy` workflow is green and run `dotnet test --settings production.runsettings` (or a subset) against `https://www.vivecortelazor.es/`.
+- Google Search Console: submit `https://www.vivecortelazor.es/sitemap.xml`, review page indexing/coverage, hreflang/canonical issues and Core Web Vitals.
+- Bing Webmaster Tools: submit the same sitemap and check crawl/indexing errors.
+- Spot-check production `robots.txt`, `sitemap.xml`, a non-existent URL (404 + `noindex,follow`) and redirect headers.
+- Run PageSpeed Insights/Lighthouse on mobile and desktop when changing images, CSS, JS or third-party scripts.
+
 ## Tests and gotchas
 
 - Test cases are generated dynamically from `Content/` at test time (via `ContentService`): only the latest 10 blog posts per language are covered, all pages are covered.
