@@ -133,6 +133,11 @@ a.social-icon {
     margin-right: 0;
 }
 
+.social-icon svg {
+    width: 1em;
+    height: 1em;
+}
+
 a.social-icon:hover {
     background-color: var(--color-text-button);
     color: var(--color-palette-dark-1);

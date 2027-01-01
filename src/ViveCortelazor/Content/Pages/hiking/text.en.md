@@ -18,7 +18,7 @@ The route, about 5 kilometers long and of medium-low difficulty, begins at the p
 
 The trail passes through a unique environment, with alders, poplars, ash trees, and Mediterranean vegetation that shelters rich fauna. Depending on the time of year, the route can be circular, but in some seasons it's necessary to retrace your steps, making it a linear route.
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151856294&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151856294&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
 <p></p>
 
 ## Circular Cortelazor - Navahermosa
@@ -30,7 +30,7 @@ From here, the path descends through dense forests to the village of **Navahermo
 
 The final stretch takes us back to [**Cortelazor**](/en), entering through the **old public washing places**, a symbol of the [**tradition and history of the village**](/en/history).
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151872225&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151872225&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
 <p></p>
 
 ## Las Vaqueras Path
@@ -40,7 +40,7 @@ The route begins at the village entrance and, after crossing **Plaza de Andaluc√
 
 We cross the road that connects **Los Marines** and [**Cortelazor**](/en) and take the **Vereda de Sevilla** (Livestock Trail) heading west. Finally, the route turns north along the **Fuenteheridos Path**, returning to [**Cortelazor la Real**](/en) after a journey full of contrasts and scenic beauty.
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151865395&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151865395&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
 <p></p>
 
 ## Hermitages Path Route
@@ -52,7 +52,7 @@ Less than a kilometer away, we take a detour to the left and cross holm oak dehe
 
 From this point, we descend towards the center of **Valdelarco** and continue eastward, crossing a beautiful landscape of cork oaks and holm oaks, until returning to [**Cortelazor la Real**](/en) through its western entrance.
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151860419&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151860419&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
 <p></p>
 
 ## Path of the Pools
@@ -64,4 +64,4 @@ The trail ascends to **Alto del Barrial**, where we turn northwest along the **M
 
 From here, we continue south along the **Cortelazor to Hinojales Path**, gradually ascending until we meet the road. Finally, we continue the climb until entering [**Cortelazor la Real**](/en) through the cemetery area, thus closing a route full of natural beauty and tradition.
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151851121&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151851121&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>

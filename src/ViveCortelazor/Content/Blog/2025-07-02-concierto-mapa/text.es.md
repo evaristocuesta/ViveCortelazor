@@ -27,7 +27,7 @@ María Luisa ha desarrollado su trayectoria en el ámbito de la música católic
 Pablo, por su parte, es **músico profesional** con titulación superior en guitarra por el Conservatorio de Sevilla, además de **productor y arreglista**. Tras dos décadas dedicadas a la docencia, hoy centra su actividad en la producción musical y en el acompañamiento de proyectos de otros artistas.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/aKn_xNLkURQ?si=XbR18zUcVVzKtDqB" 
         title="YouTube video player" 
         frameborder="0" 

@@ -21,7 +21,7 @@ Así define María Jesús su disco **“A Cal y Canto”**, un título que alude
 Este proyecto musical ha sido elaborado a fuego lento durante siete años y contiene una fusión de influencias que van desde el **flamenco** hasta la **música cubana** y **suramericana**. Está compuesto por **siete temas originales** más un **interludio**, con la colaboración de diversos artistas y la producción del guitarrista **Yannick Corre**.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/m-vtsue747M?si=gUyWAr5K9ux4js7_" 
         title="YouTube video player" 
         frameborder="0" 

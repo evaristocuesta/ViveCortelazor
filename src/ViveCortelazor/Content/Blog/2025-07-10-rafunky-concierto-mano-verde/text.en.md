@@ -13,7 +13,7 @@ Since their first collaboration, Rafunky and Chapi have built a strong musical b
 An original, energetic and vibrant proposal you won’t want to miss.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/xHt6I2s_LVc?si=IR7SmqZfA2d2t76M" 
         title="YouTube video player" 
         frameborder="0" 

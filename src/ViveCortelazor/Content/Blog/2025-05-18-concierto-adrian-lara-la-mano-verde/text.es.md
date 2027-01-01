@@ -9,7 +9,7 @@ Sus canciones beben de la **rumba flamenca** de su tierra, se deslizan por los r
 Fue precisamente en Paraguay, durante una etapa de creación, donde Adrián grabó su álbum *Mis orillas* (2019), en el estudio Music Zone de Villarrica. De ese disco nace “**Azucena**”, una canción que él mismo describe como sanadora, y que cuenta con un hermoso videoclip grabado junto al músico Leandro Duarte.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube-nocookie.com/embed/CYDlhIe6Hns?si=-7Zx0-VXflTlkhj1" 
         title="YouTube video player" 
         frameborder="0" 

@@ -21,7 +21,7 @@ That’s how María Jesús defines her album **“A Cal y Canto”**, a title in
 This musical project was crafted slowly over seven years and blends influences from **flamenco**, **Cuban music**, and other **South American styles**. It features **seven original tracks** plus an **interlude**, with contributions from various artists and production by guitarist **Yannick Corre**.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/m-vtsue747M?si=gUyWAr5K9ux4js7_" 
         title="YouTube video player" 
         frameborder="0" 

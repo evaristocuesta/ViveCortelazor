@@ -17,7 +17,7 @@ En este concierto contará con la **participación especial de Aline (Riosentí)
 Falcoff se define como un **“hacedor de canciones”**, que busca transmitir vivencias y emociones a través de una narrativa personal, independiente y profundamente conectada con los sonidos ancestrales latinoamericanos y africanos.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/fX34_dFQAYc?si=FF_hSRdAc-CNVE_-" 
         title="YouTube video player" 
         frameborder="0" 

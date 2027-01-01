@@ -15,7 +15,7 @@ Since 2006, he has devoted himself to music, first as a backing singer and later
 He currently lives between the **coast of Cádiz and Extremadura**, where he combines his artistic side with cultural projects. His music evokes great names such as **Javier Ruibal or Triana**, and is born from his life experiences and his connection with the landscapes of the South.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/0GunAGaVCYU?si=jFx7bTnNOwU0Yydu" 
         title="YouTube video player" 
         frameborder="0" 

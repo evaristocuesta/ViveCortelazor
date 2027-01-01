@@ -22,7 +22,7 @@ As she says:
 > “Trust what gives you meaning and let it be your guide.”
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/ORz00YDLgx8?si=WVdm60IBi1UpFHVk" 
         title="YouTube video player" 
         frameborder="0" 

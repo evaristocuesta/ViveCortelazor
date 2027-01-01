@@ -13,7 +13,7 @@ Laura Dos Santos, argentina de raíces andaluzas, es compositora, música, multi
 Su último trabajo discográfico, *Cantos inesperados desde el cielo*, reúne canciones dedicadas a las infancias, cuentos, músicas ambientadas en espacios naturales y suites que recorren diferentes géneros musicales del planeta. Un proyecto íntimo y poético que conecta con la sensibilidad de todas las edades.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/PIt9ASMAJQA?si=WfD8j3VzVtROrLpT" 
         title="YouTube video player" 
         frameborder="0" 

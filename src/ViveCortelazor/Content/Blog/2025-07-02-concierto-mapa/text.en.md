@@ -28,7 +28,7 @@ María Luisa previously developed her musical career in the Christian music scen
 Pablo is a **professional musician**, with a higher degree in guitar from the Seville Conservatory, as well as a **producer and arranger**. After 20 years of teaching, he now devotes his time to music production and helping other artists develop their projects.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/aKn_xNLkURQ?si=XbR18zUcVVzKtDqB" 
         title="YouTube video player" 
         frameborder="0" 

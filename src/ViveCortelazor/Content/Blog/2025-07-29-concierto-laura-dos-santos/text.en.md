@@ -13,7 +13,7 @@ Laura Dos Santos, an Argentinian artist with Andalusian roots, is a composer, mu
 Her latest album, *Cantos inesperados desde el cielo* (*Unexpected Songs from the Sky*), is a collection of songs dedicated to children, including stories, music inspired by natural settings, and suites that explore a variety of musical genres from around the world. An intimate and poetic project that connects with listeners of all ages.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/PIt9ASMAJQA?si=WfD8j3VzVtROrLpT" 
         title="YouTube video player" 
         frameborder="0" 
