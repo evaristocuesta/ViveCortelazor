@@ -5,13 +5,13 @@
 
 ![Cortelazor la Real](/images/history/history-cortelazor.jpg)
 
-### Orígenes y etimología
+## Orígenes y etimología
 
 Los primeros restos arqueológicos en la zona datan del II milenio a.C., con hallazgos en lugares como la Sierra del Cuchillar y la Cañada de los Domínguez. Durante la época romana, se estableció un asentamiento cerca del actual Santuario de Nuestra Señora de la Coronada, donde se han encontrado monedas del emperador Augusto y otros vestigios.
 
 El origen del nombre de [**Cortelazor**](/es) es incierto. Algunos historiadores sugieren que deriva de la "Corte del Rey Azor", un líder árabe de la época de los reinos de Taifas, mientras que otras teorías lo relacionan con la cetrería, actividad practicada en la zona.
 
-### Incorporación a la Corona de Castilla y evolución histórica
+## Incorporación a la Corona de Castilla y evolución histórica
 
 Tras la conquista cristiana por Alfonso X el Sabio, [**Cortelazor**](/es) pasó a formar parte de la Corona de Castilla, bajo la jurisdicción de Aracena. En 1631, Felipe IV le concedió el título de villa, permitiéndole su independencia administrativa a cambio del pago de 2.000 ducados.
 
@@ -19,13 +19,13 @@ El pueblo sufrió altibajos durante el siglo XVII debido a conflictos bélicos y
 
 El siglo XIX fue una época de crecimiento, con una población que llegó a 910 habitantes en 1887. La economía se basaba en la cabaña ganadera, la producción de corcho y la obtención de carbón vegetal.
 
-### Transformaciones en el siglo XX
+## Transformaciones en el siglo XX
 
 El siglo XX trajo consigo una importante emigración, especialmente tras la Guerra Civil y durante los años cincuenta. A pesar de ello, el pueblo logró avances significativos, como la construcción del Cuartel de la Guardia Civil en 1923 y del nuevo Ayuntamiento en 1934. La llegada de la electricidad también marcó un punto de inflexión en la vida de los habitantes.
 
 En las últimas décadas, la economía se ha diversificado con la ganadería del cerdo ibérico, la construcción y el turismo rural, destacando la recolección de setas y castañas como actividades complementarias.
 
-### Patrimonio y cultura
+## Patrimonio y cultura
 
 ![Olmo centenario de Cortelazor](/images/history/century-old-elm-cortelazor.jpg)
 
@@ -33,7 +33,7 @@ En las últimas décadas, la economía se ha diversificado con la ganadería del
 
 Otro símbolo del pueblo es su **olmo centenario**, donde antiguamente se celebraban reuniones del Concejo. Además, el **Santuario de Nuestra Señora de la Coronada** es un lugar de gran valor arqueológico y devocional.
 
-### Cortelazor en la actualidad
+## Cortelazor en la actualidad
 
 Hoy en día, [**Cortelazor la Real**](/es) mantiene su esencia tradicional y su belleza natural, atrayendo a visitantes que buscan tranquilidad y contacto con la naturaleza. Su ubicación privilegiada lo convierte en un destino ideal para el [**senderismo**](/es/senderismo) y el [turismo rural](/es/donde-dormir). Su economía sigue basándose en la ganadería y el turismo, consolidándose como un tesoro escondido en la Sierra de Huelva.
 

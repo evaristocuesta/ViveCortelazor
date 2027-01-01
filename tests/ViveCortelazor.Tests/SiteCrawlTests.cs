@@ -45,6 +45,34 @@ public class SiteCrawlTests
     }
 
     [Test]
+    public void HeadingsHaveSingleH1AndNoSkippedLevels()
+    {
+        List<string> failures = [];
+
+        foreach (var (url, page) in Site.Pages.OrderBy(pair => pair.Key, StringComparer.Ordinal))
+        {
+            int h1Count = page.Headings.Count(heading => heading.Level == 1);
+            if (h1Count != 1)
+            {
+                failures.Add($"{url}: expected exactly one H1, found {h1Count}.");
+            }
+
+            int previousLevel = 0;
+            foreach (HeadingSnapshot heading in page.Headings)
+            {
+                if (previousLevel > 0 && heading.Level > previousLevel + 1)
+                {
+                    failures.Add($"{url}: heading level jumps from H{previousLevel} to H{heading.Level} at \"{heading.Text}\".");
+                }
+
+                previousLevel = heading.Level;
+            }
+        }
+
+        Assert.That(failures, Is.Empty, string.Join(Environment.NewLine, failures));
+    }
+
+    [Test]
     [TestCaseSource(typeof(MetaTagsTestCases))]
     public void VerifyMetaTags(string url, string expectedCanonical, Dictionary<string, string> expectedAlternates)
     {

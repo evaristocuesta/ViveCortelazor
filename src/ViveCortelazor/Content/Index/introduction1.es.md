@@ -1,4 +1,4 @@
-﻿#### Cortelazor, un pueblo con encanto en la Sierra de Aracena (Huelva)
+﻿### Cortelazor, un pueblo con encanto en la Sierra de Aracena (Huelva)
 
 **Cortelazor** es un pequeño pueblo blanco situado en pleno corazón de la Sierra de Aracena y Picos de Aroche, en la provincia de Huelva, Andalucía. Con una población que ronda los **300 habitantes**, conserva intacta la esencia de la vida rural serrana.
 
@@ -8,7 +8,7 @@ Su **[patrimonio](/es/historia)**, su **[gastronomía](/es/donde-comer)** y su e
 
 ![Calles de Cortelazor](/images/index/cortelazor-streets.jpg)
 
-#### Historia y patrimonio de Cortelazor
+### Historia y patrimonio de Cortelazor
 
 El casco urbano de **Cortelazor** conserva la huella de su pasado, con calles estrechas y arquitectura tradicional serrana. Como ocurre en muchos pueblos de la **Sierra de Huelva**, su patrimonio es sencillo pero significativo.
 

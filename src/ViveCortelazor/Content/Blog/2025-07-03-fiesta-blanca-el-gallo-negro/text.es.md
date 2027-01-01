@@ -2,7 +2,7 @@
 
 ![Fiesta blanca y cumplechévere en El Gallo Negro Cortelazor](/images/blog/2025-07-03-fiesta-blanca-el-gallo-negro/cartel-fiesta-blanca-el-gallo-negro.jpg)
 
-### ¿Qué te espera?
+## ¿Qué te espera?
 
 - **Trío Marakatú**  
   Batucada brasileña que nos pondrá a bailar con sus ritmos salvajes.
@@ -13,7 +13,7 @@
 - **Nachévere y Bistec**  
   Dos DJs que harán vibrar la pista con sus sesiones, además de **invitados sorpresa**.
 
-### Ven vestido de blanco
+## Ven vestido de blanco
 
 Te esperamos con el mejor ambiente en la **Piscina Municipal de Cortelazor**, en el **Polígono La Loba, 1A, 21208, Huelva**.  
 ¡Vístete de blanco, trae tus ganas de fiesta y ven a disfrutar como nunca!

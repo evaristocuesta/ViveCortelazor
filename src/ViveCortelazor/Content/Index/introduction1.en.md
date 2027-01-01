@@ -1,4 +1,4 @@
-﻿#### Cortelazor, a Charming Village in the Sierra de Aracena (Huelva)
+﻿### Cortelazor, a Charming Village in the Sierra de Aracena (Huelva)
 
 **Cortelazor** is a small white village located in the heart of the Sierra de Aracena y Picos de Aroche, in the province of Huelva, Andalusia. With a population of around **300 inhabitants**, it preserves the true essence of traditional rural life in the mountains.
 
@@ -8,7 +8,7 @@ Its **[heritage](/en/history)**, its **[gastronomy](/en/where-to-eat)**, and its
 
 ![Streets of Cortelazor](/images/index/cortelazor-streets.jpg)
 
-#### History and Heritage of Cortelazor
+### History and Heritage of Cortelazor
 
 The old town of **Cortelazor** preserves traces of its past, with narrow streets and traditional mountain architecture. As in many villages of the **Sierra de Huelva**, its heritage is simple yet meaningful.
 

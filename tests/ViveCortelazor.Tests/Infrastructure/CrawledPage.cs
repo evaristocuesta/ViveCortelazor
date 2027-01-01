@@ -11,6 +11,15 @@ public sealed class AlternateLinkSnapshot
     public string? Href { get; set; }
 }
 
+public sealed class HeadingSnapshot
+{
+    [JsonPropertyName("level")]
+    public int Level { get; set; }
+
+    [JsonPropertyName("text")]
+    public string Text { get; set; } = string.Empty;
+}
+
 public sealed class CrawledPageSnapshot
 {
     [JsonPropertyName("title")]
@@ -27,6 +36,9 @@ public sealed class CrawledPageSnapshot
 
     [JsonPropertyName("structuredData")]
     public List<string> StructuredData { get; set; } = [];
+
+    [JsonPropertyName("headings")]
+    public List<HeadingSnapshot> Headings { get; set; } = [];
 
     [JsonPropertyName("images")]
     public List<string> Images { get; set; } = [];
@@ -58,6 +70,7 @@ public sealed class CrawledPage
     public string? Robots { get; init; }
     public IReadOnlyDictionary<string, string> Alternates { get; init; } = new Dictionary<string, string>(StringComparer.Ordinal);
     public IReadOnlyList<string> StructuredData { get; init; } = [];
+    public IReadOnlyList<HeadingSnapshot> Headings { get; init; } = [];
     public IReadOnlyList<string> Images { get; init; } = [];
     public IReadOnlyList<string> MetaImages { get; init; } = [];
     public IReadOnlyList<string> Css { get; init; } = [];

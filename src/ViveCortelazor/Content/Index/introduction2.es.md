@@ -1,4 +1,4 @@
-﻿#### Qué ver y qué hacer en Cortelazor
+﻿### Qué ver y qué hacer en Cortelazor
 
 Si te preguntas qué ver en **Cortelazor**, la respuesta combina naturaleza, cultura y tradición.
 
@@ -10,7 +10,7 @@ Puedes consultar información ampliada sobre itinerarios y recorridos en la secc
 
 ![Senderismo en Cortelazor](/images/hiking/hiking.jpg)
 
-#### Senderismo y naturaleza en la Sierra de Huelva
+### Senderismo y naturaleza en la Sierra de Huelva
 
 El entorno natural de **Cortelazor** es uno de sus mayores atractivos. Encinas, alcornoques y castaños dibujan un paisaje que permanece verde buena parte del año.
 
