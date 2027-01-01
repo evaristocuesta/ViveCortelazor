@@ -17,6 +17,8 @@ El ambiente es familiar, la atención cercana y amable, y los precios muy razona
 
 ## Mesón El Maño
 
+![Especialidades de la Sierra en Cortelazor](/images/where-to-eat/donde-comer.jpg)
+
 Ubicado también en la plaza principal del pueblo, el Mesón El Maño es otro de esos lugares donde comer en **Cortelazor** se convierte en toda una experiencia. Ideal para entrar en calor tras una [**ruta por la Sierra de Aracena**](/es/senderismo).
 
 Este mesón es conocido por su cocina casera de calidad, elaborada con productos locales y carnes ibéricas. Entre sus especialidades destaca el **abanico al oloroso**, considerado por muchos como “una de las cosas más ricas que han probado”, las **albóndigas de setas, el revuelto de gurumelo, la presa ibérica con patatas caseras y los surtidos de chacinas y quesos**. También son muy recomendadas sus **croquetas y sus **postres caseros**.
@@ -27,6 +29,8 @@ El trato es cercano, amable y muy familiar y con precios populares.
 
 
 ## Mesón El Matadero
+
+![Carne a la brasa con patatas en Cortelazor](/images/where-to-eat/donde-comer-01.jpg)
 
 Con un nombre que evoca su historia, **Mesón El Matadero** está ubicado en el antiguo matadero familiar del pueblo, un edificio con solera reconvertido en un espacio rústico y acogedor donde la cocina tradicional cobra todo el protagonismo. Desde su apertura en 2015, se ha convertido en una referencia gastronómica en la zona, gracias a su respeto por el producto y su apuesta por el sabor auténtico de la sierra.
 
@@ -52,6 +56,14 @@ Además, aquí podrás encontrar una espectacular **piscina infinita de agua sal
 El mesón forma parte de la **Finca El Chaparral**, que cuenta con **apartamentos rústicos** para hasta seis personas, rodeados de jardines, con terrazas exteriores y unas vistas de ensueño. Una opción perfecta para quienes quieren comer bien, descansar y conectar con la naturaleza.
 
 🔗 [Facebook de Mesón Los Madroños](https://www.facebook.com/mesonlosmadronos)
+
+## La Loba
+
+En el Polígono La Loba, junto a la piscina municipal de Cortelazor, se encuentra **La Loba**, el nuevo bar de la piscina. Su terraza frente a la piscina y con vistas a la Sierra de Aracena lo convierte en una parada perfecta para tomar algo o comer después de un día de baño o de [**ruta de senderismo**](/es/senderismo).
+
+Su propuesta reúne lo mejor de la **cocina serrana** y del **mar**: además de las especialidades de la Sierra, como carnes a la brasa, guisos y setas de temporada, ofrece **pescado fresco, marisco** y otras especialidades marineras. Una combinación poco habitual en la zona que permite disfrutar en la misma mesa de una buena parrillada y de un plato de pescado o marisco.
+
+Es una opción muy recomendable si buscas comer en Cortelazor sin renunciar a la tradición serrana ni a los sabores del mar, especialmente en temporada de piscina.
 
 ---
 
