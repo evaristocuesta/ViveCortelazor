@@ -15,7 +15,7 @@ Alberto Leal’s music blends **sensitivity and strength**, with honest songs an
 Accompanied by Miguelo Delgado’s guitar, the concert promises a **warm and special atmosphere**, the kind that leaves a lasting impression and is enjoyed from beginning to end.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/IAoqGFeDXCU?si=0GKWsMw2FQzMK37o" 
         title="YouTube video player" 
         frameborder="0" 

@@ -22,7 +22,7 @@ Como dice ella misma:
 > “Confía en aquello que te da significado y deja que sea tu guía.”
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/ORz00YDLgx8?si=WVdm60IBi1UpFHVk" 
         title="YouTube video player" 
         frameborder="0" 

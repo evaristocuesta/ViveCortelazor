@@ -1,5 +1,5 @@
 ﻿<div style="position: relative; width: 100%; padding-bottom: 90%; height: 0; overflow: hidden;">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fcortelazorlareal%2Fvideos%2F1014796130108902%2F&width=734&show_text=true&height=524&appId" 
         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; overflow: hidden;" 
         style="border:none;overflow:hidden" 

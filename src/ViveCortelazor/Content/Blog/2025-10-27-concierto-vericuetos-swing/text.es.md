@@ -27,7 +27,7 @@ El grupo logra un equilibrio entre lo clásico y lo contemporáneo: un repertori
 El quinteto, nacido entre **Morón** y **Marchena**, lleva en sus manos el arte de la tierra. Su música tiene alma de calle, eco de compás y espíritu libre. Una cita imperdible para disfrutar del mejor **swing con acento andaluz**.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/u1-BYZ7Yrts?si=xAKtjkouRUKh34sE" 
         title="YouTube video player" 
         frameborder="0" 

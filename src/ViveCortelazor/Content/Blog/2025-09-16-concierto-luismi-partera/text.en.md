@@ -17,7 +17,7 @@ Luismi Partera’s influences are as broad as they are profound, ranging from th
 With his guitar and voice at the center, Luismi offers an honest and moving proposal, where the search for textures and harmonies becomes an experience for the audience.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/ISWGsdjSSxo?si=UBMr8bzaAtYt4GzT" 
         title="YouTube video player" 
         frameborder="0" 

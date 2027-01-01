@@ -15,7 +15,7 @@ La música de Alberto Leal combina **sensibilidad y fuerza**, con canciones hone
 Acompañado por la guitarra de Miguelo Delgado, el concierto promete un **ambiente cercano y especial**, de esos que no dejan indiferente y que se disfrutan de principio a fin.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/IAoqGFeDXCU?si=0GKWsMw2FQzMK37o" 
         title="YouTube video player" 
         frameborder="0" 

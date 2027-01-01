@@ -17,7 +17,7 @@ For this concert, he will be joined by the **special participation of Aline (Rio
 Falcoff defines himself as a **“songmaker”**, seeking to convey experiences and emotions through a personal narrative, independent and deeply connected with the ancestral sounds of Latin America and Africa.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/fX34_dFQAYc?si=FF_hSRdAc-CNVE_-" 
         title="YouTube video player" 
         frameborder="0" 

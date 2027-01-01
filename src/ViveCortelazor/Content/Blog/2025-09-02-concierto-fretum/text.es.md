@@ -15,7 +15,7 @@ Desde 2006 se ha dedicado a la música, primero como corista y luego como compos
 Actualmente reside entre la **costa de Cádiz y Extremadura**, donde combina su faceta artística con proyectos culturales. Su música recuerda a grandes nombres como **Javier Ruibal o Triana**, y nace de sus experiencias vitales y de la conexión con los paisajes del sur.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/0GunAGaVCYU?si=jFx7bTnNOwU0Yydu" 
         title="YouTube video player" 
         frameborder="0" 

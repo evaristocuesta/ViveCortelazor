@@ -17,7 +17,7 @@ Las influencias de Luismi Partera son tan amplias como profundas, y abarcan desd
 Con su guitarra y voz como eje principal, Luismi ofrece una propuesta honesta y emotiva, en la que la búsqueda de texturas y armonías se convierte en una experiencia para el público.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/ISWGsdjSSxo?si=UBMr8bzaAtYt4GzT" 
         title="YouTube video player" 
         frameborder="0" 

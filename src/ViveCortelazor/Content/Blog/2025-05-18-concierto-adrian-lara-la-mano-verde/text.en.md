@@ -9,7 +9,7 @@ His songs draw from the **flamenco rumba** of his homeland, flow through the gen
 It was during a creative period in Paraguay that Adrián recorded his album *Mis orillas* (2019), at the Music Zone studio in Villarrica. One of its standout tracks is "**Azucena**", a healing song accompanied by a beautiful music video recorded alongside musician Leandro Duarte.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube-nocookie.com/embed/CYDlhIe6Hns?si=-7Zx0-VXflTlkhj1" 
         title="YouTube video player" 
         frameborder="0" 

@@ -27,7 +27,7 @@ The group achieves a balance between the classic and the contemporary: a reperto
 The quintet, born between **Morón** and **Marchena**, carries the art and spirit of Andalusian tradition in their hands. Their music has the soul of the street, the rhythm of flamenco, and a free-spirited energy. An unmissable concert to enjoy the best **swing with an Andalusian accent**.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/u1-BYZ7Yrts?si=xAKtjkouRUKh34sE" 
         title="YouTube video player" 
         frameborder="0" 

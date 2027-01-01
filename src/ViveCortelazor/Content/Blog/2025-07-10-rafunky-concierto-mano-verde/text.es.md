@@ -13,7 +13,7 @@ Desde su primer encuentro, la conexión entre Rafunky y Chapi ha dado como fruto
 Una propuesta original, potente y muy viva que no te puedes perder.
 
 <div class="ratio ratio-16x9">
-    <iframe 
+    <iframe loading="lazy" 
         src="https://www.youtube.com/embed/xHt6I2s_LVc?si=IR7SmqZfA2d2t76M" 
         title="YouTube video player" 
         frameborder="0" 

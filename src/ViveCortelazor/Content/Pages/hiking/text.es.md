@@ -18,7 +18,7 @@ El recorrido, de unos 5 kilómetros y dificultad media-baja, comienza en los apa
 
 El sendero atraviesa un entorno único, con alisos, chopos, fresnos y vegetación mediterránea que cobija una rica fauna. Dependiendo de la época del año, la ruta puede hacerse circular, pero en algunas estaciones es necesario desandar el camino y hacerla de forma lineal.
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151856294&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151856294&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
 <p></p>
 
 ## Circular Cortelazor - Navahermosa
@@ -30,7 +30,7 @@ Desde aquí, el camino desciende entre densos bosques hasta la aldea de **Navahe
 
 El tramo final nos lleva de regreso a [**Cortelazor**](/es), entrando por los **antiguos lavaderos públicos**, un símbolo de la [**tradición y la historia del pueblo**](/es/historia).
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151872225&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151872225&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
 <p></p>
 
 ## Camino de las Vaqueras
@@ -40,7 +40,7 @@ La ruta comienza en la entrada del pueblo y, tras atravesar la **Plaza de Andalu
 
 Cruzamos la carretera que une **Los Marines** y [**Cortelazor**](/es) y tomamos la **Vereda de Sevilla** (Vía Pecuaria) en dirección oeste. Finalmente, la ruta gira al norte por el **Camino de Fuenteheridos**, regresando a [**Cortelazor la Real**](/es) tras un recorrido lleno de contrastes y belleza paisajística.
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151865395&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151865395&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
 <p></p>
 
 ## Ruta del Camino de las Ermitas
@@ -52,7 +52,7 @@ A menos de un kilómetro, tomamos un desvío a la izquierda y atravesamos dehesa
 
 Desde este punto, descendemos hacia el núcleo de **Valdelarco** y continuamos en dirección este, atravesando un hermoso paisaje de alcornoques y encinas, hasta regresar a [**Cortelazor la Real**](/es) por su entrada occidental.
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151860419&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151860419&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
 <p></p>
 
 ## Camino de los Charcos
@@ -64,4 +64,4 @@ El sendero asciende hasta el **Alto del Barrial**, donde giramos hacia el noroes
 
 Desde aquí, seguimos hacia el sur por el **Camino de Cortelazor a Hinojales**, ascendiendo progresivamente hasta encontrarnos con la carretera. Finalmente, continuamos la subida hasta entrar en [**Cortelazor la Real**](/es) por la zona del cementerio, cerrando así una ruta llena de belleza natural y tradición.
 
-<iframe frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151851121&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
+<iframe loading="lazy" frameBorder="0" scrolling="no" src="https://es.wikiloc.com/wikiloc/embedv2.do?id=151851121&elevation=on&images=on&maptype=H" width="100%" height="500"></iframe>
