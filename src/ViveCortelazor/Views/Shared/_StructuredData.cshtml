@@ -5,11 +5,13 @@
 @using Microsoft.AspNetCore.Mvc.Localization
 @using Microsoft.Extensions.Options
 @using ViveCortelazor.Extensions
+@using ViveCortelazor.Models
 @using ViveCortelazor.Options
 @using ViveCortelazor.Services
 
 @inject IOptions<WebSettings> WebSettings
 @inject ImageVersionService ImageVersion
+@inject IAccommodationService AccommodationService
 
 @functions {
     private string? GetViewDataString(string key)
@@ -72,16 +74,44 @@
         bool isContentPage = "Page".Equals(action);
         bool isAccommodation = "Accommodation".Equals(controller) && "Index".Equals(action);
 
+        string organizationId = $"{host}/#organization";
+        string websiteId = $"{host}/#website";
+        string websiteLogoUrl = $"{host}{ImageVersion.VersionedUrl("/images/fox.svg")}";
+
+        var organization = new Dictionary<string, object>
+        {
+            ["@type"] = "Organization",
+            ["@id"] = organizationId,
+            ["name"] = "Vive Cortelazor",
+            ["url"] = $"{host}/",
+            ["logo"] = new Dictionary<string, object>
+            {
+                ["@type"] = "ImageObject",
+                ["url"] = websiteLogoUrl
+            },
+            ["sameAs"] = new[]
+            {
+                "https://www.instagram.com/vivecortelazor/",
+                "https://www.facebook.com/vivecortelazor/",
+                "https://www.youtube.com/@vivecortelazor"
+            }
+        };
+
         var graph = new List<Dictionary<string, object>>
         {
+            organization,
             new()
             {
                 ["@type"] = "WebSite",
-                ["@id"] = $"{host}/#website",
+                ["@id"] = websiteId,
                 ["name"] = "Vive Cortelazor",
                 ["alternateName"] = "Vive Cortelazor - Sierra de Aracena",
                 ["url"] = $"{host}/",
-                ["inLanguage"] = new[] { "es", "en" }
+                ["inLanguage"] = new[] { "es", "en" },
+                ["publisher"] = new Dictionary<string, object>
+                {
+                    ["@id"] = organizationId
+                }
             }
         };
 
@@ -120,12 +150,14 @@
             graph.Add(destination);
         }
 
+        string articleId = $"{currentCanonical}#article";
+
         if (isBlogPost)
         {
             var article = new Dictionary<string, object>
             {
                 ["@type"] = "BlogPosting",
-                ["@id"] = $"{currentCanonical}#article",
+                ["@id"] = articleId,
                 ["mainEntityOfPage"] = new Dictionary<string, object>
                 {
                     ["@type"] = "WebPage",
@@ -141,17 +173,11 @@
                 },
                 ["publisher"] = new Dictionary<string, object>
                 {
-                    ["@type"] = "Organization",
-                    ["name"] = "Vive Cortelazor",
-                    ["logo"] = new Dictionary<string, object>
-                    {
-                        ["@type"] = "ImageObject",
-                        ["url"] = $"{host}{ImageVersion.VersionedUrl("/images/fox.svg")}"
-                    }
+                    ["@id"] = organizationId
                 },
                 ["isPartOf"] = new Dictionary<string, object>
                 {
-                    ["@id"] = $"{host}/#website"
+                    ["@id"] = websiteId
                 }
             };
 
@@ -179,6 +205,8 @@
             graph.Add(article);
         }
 
+        string? breadcrumbId = null;
+
         if (isBlogPost || isContentPage || isAccommodation)
         {
             var items = new List<Dictionary<string, object>>
@@ -196,13 +224,96 @@
                 items.Add(BuildListItem(items.Count + 1, title, currentCanonical));
             }
 
+            breadcrumbId = $"{currentCanonical}#breadcrumb";
+
             graph.Add(new Dictionary<string, object>
             {
                 ["@type"] = "BreadcrumbList",
-                ["@id"] = $"{currentCanonical}#breadcrumb",
+                ["@id"] = breadcrumbId,
                 ["itemListElement"] = items
             });
         }
+
+        if (isAccommodation)
+        {
+            List<AccommodationViewmodel> accommodations = AccommodationService.GetAccommodations(lang);
+            var accommodationItems = new List<Dictionary<string, object>>();
+
+            for (int i = 0; i < accommodations.Count; i++)
+            {
+                AccommodationViewmodel accommodation = accommodations[i];
+
+                accommodationItems.Add(new Dictionary<string, object>
+                {
+                    ["@type"] = "ListItem",
+                    ["position"] = i + 1,
+                    ["item"] = new Dictionary<string, object>
+                    {
+                        ["@type"] = "LodgingBusiness",
+                        ["name"] = accommodation.Name,
+                        ["description"] = string.IsNullOrWhiteSpace(accommodation.Description2)
+                            ? accommodation.Description
+                            : $"{accommodation.Description}. {accommodation.Description2}",
+                        ["url"] = accommodation.Url,
+                        ["image"] = $"{host}{ImageVersion.VersionedUrl(accommodation.Image)}"
+                    }
+                });
+            }
+
+            graph.Add(new Dictionary<string, object>
+            {
+                ["@type"] = "ItemList",
+                ["@id"] = $"{currentCanonical}#accommodations",
+                ["name"] = title ?? (isEnglish ? "Where to sleep in Cortelazor" : "Dónde dormir en Cortelazor"),
+                ["numberOfItems"] = accommodations.Count,
+                ["itemListElement"] = accommodationItems
+            });
+        }
+
+        var webPage = new Dictionary<string, object>
+        {
+            ["@type"] = "WebPage",
+            ["@id"] = currentCanonical,
+            ["url"] = currentCanonical,
+            ["name"] = title ?? currentCanonical,
+            ["inLanguage"] = lang,
+            ["isPartOf"] = new Dictionary<string, object>
+            {
+                ["@id"] = websiteId
+            }
+        };
+
+        if (description is not null)
+        {
+            webPage["description"] = description;
+        }
+
+        if (imageUrl.Length > 0)
+        {
+            webPage["primaryImageOfPage"] = new Dictionary<string, object>
+            {
+                ["@type"] = "ImageObject",
+                ["url"] = imageUrl
+            };
+        }
+
+        if (breadcrumbId is not null)
+        {
+            webPage["breadcrumb"] = new Dictionary<string, object>
+            {
+                ["@id"] = breadcrumbId
+            };
+        }
+
+        if (isBlogPost)
+        {
+            webPage["mainEntity"] = new Dictionary<string, object>
+            {
+                ["@id"] = articleId
+            };
+        }
+
+        graph.Add(webPage);
 
         structuredDataJson = JsonSerializer.Serialize(new Dictionary<string, object>
         {
