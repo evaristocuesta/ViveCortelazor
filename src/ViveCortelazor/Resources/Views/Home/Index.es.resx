@@ -124,7 +124,7 @@
     <value>Árboles en Cortelazor</value>
   </data>
   <data name="Description" xml:space="preserve">
-    <value>Bienvenido a Vive Cortelazor, donde podrás encontrar información del encantador pueblo de Cortelazor la Real, en pleno corazón de la Sierra de Aracena. Disfruta de su naturaleza, historia y gastronomía únicas.</value>
+    <value>Descubre Cortelazor la Real, un encantador pueblo de la Sierra de Aracena: naturaleza, historia, gastronomía y rutas de senderismo en Huelva.</value>
   </data>
   <data name="Hiking" xml:space="preserve">
     <value>Senderismo</value>
@@ -142,9 +142,6 @@
     <value>Además de su belleza natural, [**Cortelazor**](/es) es un lugar donde la [**gastronomía tradicional**](/es/donde-comer) juega un papel fundamental. Los productos derivados del **cerdo ibérico, la miel, los quesos artesanales y los guisos serranos** son solo algunas de las delicias que podrás disfrutar en sus mesones y bares.
 
 Si buscas una experiencia auténtica en contacto con la naturaleza, la [**historia**](/es/historia) y la cultura de la **Sierra de Aracena**, [**Vive Cortelazor**](/es) es tu guía perfecta para descubrir todo lo que este maravilloso pueblo tiene para ofrecer.</value>
-  </data>
-  <data name="Keywords" xml:space="preserve">
-    <value>Cortelazor la Real, Sierra de Aracena, Viajar a Cortelazor, Pueblos de la Sierra de Aracena, Turismo rural en Cortelazor, Naturaleza en Cortelazor, Senderismo en la Sierra de Aracena, Gastronomía de Cortelazor, Patrimonio histórico de Cortelazor, Qué ver en Cortelazor, Alojamiento en Cortelazor, Cultura de la Sierra de Aracena, Actividades al aire libre en Cortelazor, Rutas de senderismo en la Sierra de Aracena, Rutas de senderismo en Cortelazor, pueblos de Huelva, Andalucía, pueblos de Andalucía</value>
   </data>
   <data name="Latest posts" xml:space="preserve">
     <value>Últimos posts</value>
@@ -166,5 +163,8 @@ Si buscas una experiencia auténtica en contacto con la naturaleza, la [**histor
   </data>
   <data name="Where to sleep" xml:space="preserve">
     <value>Dónde dormir</value>
+  </data>
+  <data name="SeoTitle" xml:space="preserve">
+    <value>Cortelazor la Real, Sierra de Aracena - Vive Cortelazor</value>
   </data>
 </root>

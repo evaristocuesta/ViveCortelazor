@@ -1,8 +1,8 @@
-﻿@model ViveCortelazor.Models.ContentViewModel
+﻿@using ViveCortelazor.Extensions
+@model ViveCortelazor.Models.ContentViewModel
 
 @{
-    ViewData["Title"] = $"{Model.Title} - Vive Cortelazor - Sierra de Aracena";
-    ViewData["Keywords"] = Model.Keywords;
+    ViewData["Title"] = (Model.SeoTitle ?? Model.Title).ToSeoTitle();
     ViewData["Description"] = Model.Description;
     ViewData["Image"] = Model.Image;
     ViewData["ImageWidth"] = Model.ImageWidth;

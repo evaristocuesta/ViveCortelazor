@@ -1,9 +1,10 @@
 ﻿@using Markdig
+@using ViveCortelazor.Extensions
 
 @inject IViewLocalizer Localizer
 
 @{
-    ViewData["Title"] = $"{Localizer["Privacy"].Value} - Vive Cortelazor - Sierra de Aracena";
+    ViewData["Title"] = Localizer["Privacy"].Value.ToSeoTitle();
     ViewData["Robots"] = "noindex,follow";
 }
 <div class="container">

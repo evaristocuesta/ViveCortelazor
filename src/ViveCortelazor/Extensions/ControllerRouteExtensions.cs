@@ -114,16 +114,20 @@ public static class ControllerRouteExtensions
                 constraints: new { lang = @"(\w{2})" });
         }
 
-        int numPagesPosts = (int)Math.Ceiling((double)posts.Count / 10);
+        int esNumPagesPosts = (int)Math.Ceiling((double)contentService.GetContentList("Content/Blog", "es").Count / 10);
+        int enNumPagesPosts = (int)Math.Ceiling((double)contentService.GetContentList("Content/Blog", "en").Count / 10);
 
-        foreach (var page in Enumerable.Range(1, numPagesPosts))
+        foreach (var page in Enumerable.Range(2, Math.Max(0, esNumPagesPosts - 1)))
         {
             app.MapControllerRoute(
                 name: $"es/blog/{page}",
                 pattern: $"es/blog/{page}",
                 defaults: new { lang = "es", controller = "Blog", action = "Blog", pageNumber = page },
                 constraints: new { lang = @"(\w{2})" });
+        }
 
+        foreach (var page in Enumerable.Range(2, Math.Max(0, enNumPagesPosts - 1)))
+        {
             app.MapControllerRoute(
                 name: $"en/blog/{page}",
                 pattern: $"en/blog/{page}",
