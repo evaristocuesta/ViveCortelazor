@@ -27,15 +27,15 @@ public class SiteCrawlTests
 
     [Test]
     [TestCase("", "Vive Cortelazor - Sierra de Aracena")]
-    [TestCase("es", "Vive Cortelazor - Sierra de Aracena")]
-    [TestCase("en", "Vive Cortelazor - Sierra de Aracena")]
-    [TestCase("es/privacidad", "Política de privacidad - Vive Cortelazor - Sierra de Aracena")]
-    [TestCase("en/privacy", "Privacy policy - Vive Cortelazor - Sierra de Aracena")]
-    [TestCase("es/cookies", "Política de Cookies - Vive Cortelazor - Sierra de Aracena")]
-    [TestCase("en/cookies", "Cookies policy - Vive Cortelazor - Sierra de Aracena")]
+    [TestCase("es", "Cortelazor la Real, Sierra de Aracena - Vive Cortelazor")]
+    [TestCase("en", "Cortelazor la Real, Sierra de Aracena - Vive Cortelazor")]
+    [TestCase("es/privacidad", "Política de privacidad - Vive Cortelazor")]
+    [TestCase("en/privacy", "Privacy policy - Vive Cortelazor")]
+    [TestCase("es/cookies", "Política de Cookies - Vive Cortelazor")]
+    [TestCase("en/cookies", "Cookies policy - Vive Cortelazor")]
     [TestCase("es/donde-dormir", "Alojamiento rural en Cortelazor - Sierra de Aracena")]
     [TestCase("en/where-to-sleep", "Rural accommodation in Cortelazor - Sierra de Aracena")]
-    [TestCase("page-no-exists", "Página no encontrada - Vive Cortelazor - Sierra de Aracena")]
+    [TestCase("page-no-exists", "Página no encontrada - Vive Cortelazor")]
     [TestCaseSource(typeof(HasTitleAsyncTestCases))]
     public void HasTitle(string url, string title)
     {
@@ -102,8 +102,8 @@ public class SiteCrawlTests
     }
 
     [Test]
-    [TestCase("es/historia", "es", "Inicio", "Historia")]
-    [TestCase("en/history", "en", "Home", "History")]
+    [TestCase("es/historia", "es", "Inicio", "Historia de Cortelazor la Real")]
+    [TestCase("en/history", "en", "Home", "History of Cortelazor la Real")]
     public void ContentPageHasBreadcrumbStructuredData(
         string url,
         string lang,

@@ -26,7 +26,6 @@
 @{
     string? title = GetViewDataString("Title");
     string? description = GetViewDataString("Description");
-    string? keywords = GetViewDataString("Keywords");
     string? robots = GetViewDataString("Robots");
     string? image = GetViewDataString("Image");
     string? imageWidth = GetViewDataString("ImageWidth");
@@ -69,10 +68,6 @@
 @if (description is not null)
 {
     <meta name="description" content="@description" />
-}
-@if (keywords is not null)
-{
-    <meta name="keywords" content="@keywords" />
 }
 @if (imageUrl.Length > 0)
 {
